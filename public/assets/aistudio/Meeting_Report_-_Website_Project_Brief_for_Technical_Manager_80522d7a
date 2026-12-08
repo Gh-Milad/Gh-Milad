@@ -1,0 +1,64 @@
+﻿Meeting Report: Website Project Brief for Technical Manager
+Date: November 29, 2026
+From: Office Manager (on behalf of CEO)
+To: Technical Assistant (Technical Manager)
+Status: Approved — Phase 1–4 Starter Scaffold Built (November 30, 2026)
+1. Project Goal & Phased Build Plan
+Build a fast, lightweight public website accessible reliably from Canada and the Maldives, rolled out in four phases:
+
+
+* Phase 1 — Biography & Photo Gallery: Clean landing biography page plus a fast-loading WebP photo gallery.
+* Phase 2 — Main Screen & Posts (Blog): Main feed/home screen supporting written posts, articles, and updates.
+* Phase 3 — Vlog Section: Embedded video section using YouTube (youtube-nocookie.com) embeds so video bandwidth costs $0.
+* Phase 4 — WORLD OF YOU (Gamified Operational World & Watcher Spectator Mode) [CEO Approved]:
+   * Zero-Token Architecture: 2D top-down/isometric virtual office interface deployed on the existing $0/month Cloudflare Pages stack, driven deterministically (0 LLM tokens) by a world_state.json snapshot compiled from Agent_Handoffs/*.json and CEO Executive Report - Team Assistance Operations. Production ask_gemini() prompts remain strictly isolated from game lore or world narration.
+   * Full Operational Lifecycle (Office Manager + All Specialists): Visualizes Office Manager, Technical Assistant, Market Analyzer, Content Creator, and Scenario Writer across every operational state: Standby/Idle Desk (Brand Frame incomplete or handoff missing), Data Ingestion Terminal (01_data_to_market), Active Workstation Execution, CEO Approval Gate (needs_review), Bottleneck Warning Beacons (>24h stalled gates), and Completed Archive Trophies (04_final_scenario).
+   * Dual Access Views (CEO View & Watcher Mode):
+      * CEO View (Authenticated): Full visibility into workstations, live handoff packet inspection, XP/KPI scoreboards, and approval gate triggers.
+      * Watcher Mode (Read-Only Spectator): Frontend observer mode (no separate LLM agent) displaying real-time agent positions, active queues, bottleneck alerts, and completed mission logs with zero write or approval permissions.
+   * Operational XP & KPI Rules: Stage 0 batch ingested (+10 XP), First-pass CEO approval without rejection (+50 XP + Quality Streak badge), Full pipeline chain completion (+100 Team XP + Office Archive trophy).
+2. Hosting & Cost Decision (Why Not Iran Servers)
+* Decision: Do NOT host on servers inside Iran. International internet blackouts and gateway throttling inside Iran regularly block visitors in Canada and the Maldives.
+* Selected Stack: Static site (Astro or Hugo) hosted on Cloudflare Pages (or GitHub Pages) connected to a GitHub repository.
+* Cost Structure:
+
+
+Item
+	Service / Provider
+	Monthly / Annual Cost
+	Static Site Hosting
+	Cloudflare Pages / GitHub Pages
+	$0 / month
+	Vlog Video Delivery
+	YouTube Embeds (youtube-nocookie.com)
+	$0 / month
+	Custom Domain
+	Domain Registrar
+	~$12 / year
+	3. Team Structure & Role Allocation (No New Agent Needed)
+No additional agent is being added. Existing roles cover the entire workflow:
+
+
+Role
+	Key Responsibilities
+	CEO (Founder)
+	Approves brand settings, architecture, and every release.
+	Office Manager
+	Tracks milestones, enforces CEO approval gates, and coordinates handoffs. Defines Phase 4 XP/KPI scoring thresholds and state-mapping rules.
+	Technical Assistant (You)
+	Builds the website code, image optimization pipeline, GitHub repo, and Cloudflare Pages deployment. Builds the Phase 4 world_state.json exporter and 2D virtual office frontend (CEO View + read-only Watcher Mode).
+	Market Analyzer
+	Defines positioning and audience angles for the bio and posts.
+	Content Creator
+	Writes the biography text, photo captions, and blog posts.
+	Scenario Writer
+	Writes scene-by-scene scripts for the Phase 3 vlog.
+	Note on Watcher Role: Implemented strictly as a read-only frontend spectator mode in Phase 4—no additional LLM agent is created.
+4. Technical Readiness Checklist (Standby Instructions)
+Upon CEO Approved sign-off on November 30, 2026, all 4 checklist items have been scaffolded into team-assistance-website-phase1-4.zip and documented in Website Phase 1-4 Code & Deployment Guide inside Team Assistance / Technical Assistant, while keeping runtime pipeline gate auto_approve=False enforced:
+
+
+1. Prepare a clean static-site starter structure (Phase 1 Bio + WebP Gallery, Phase 2 Markdown Blog, Phase 3 YouTube Embed Grid, Phase 4 WORLD OF YOU 2D Office Canvas with CEO View & Watcher Mode).
+2. Prepare the GitHub-to-Cloudflare Pages deployment workflow.
+3. Align visual styling hooks to read from the CEO's Brand Frame parameters (COMPANY_NICHE, BRAND_VOICE, BRAND_COLORS) once populated.
+4. Prepare the zero-token Python state exporter (world_state.json) mapping Agent_Handoffs/*.json and CEO Executive Report statuses to workstation coordinates, XP counters, and gate alerts.

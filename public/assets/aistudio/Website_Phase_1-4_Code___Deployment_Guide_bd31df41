@@ -1,0 +1,252 @@
+﻿Website Phase 1–4 & WORLD OF YOU — Code & Deployment Guide
+Production Architecture, Zero-Token Exporter Specifications, Dual-Mode Access, and Cloudflare Pages Runbook
+
+
+________________
+
+
+1. Executive Overview & Dual-Layer Governance
+Executive Sign-Off & Safety Enforcement
+This technical manual details the architecture, state-export pipeline, and deployment topology for the combined Website (Phases 1–4) and the interactive visual telemetry dashboard, WORLD OF YOU.
+
+
+* Executive Sign-Off: Formally executed and confirmed on November 30, 2026.
+* Pipeline Governance Rule: To preserve human oversight and prevent unintended autonomous production pushes, the pipeline configuration parameter auto_approve=False is strictly enforced across all CI/CD workflows and Cloudflare edge functions. Stage gate transitions require explicit human interaction via the authenticated CEO interface.
+Starter Repository Archive Architecture
+The production codebase is packaged in team-assistance-website-phase1-4.zip (located under Team Assistance / Technical Assistant). The application is designed for zero-tier infrastructure cost ($0/month hosting) using static site pre-rendering coupled with lightweight Cloudflare Workers edge computing.
+
+
+* Framework: Astro 4.x (configured for static output: output: 'static').
+* Language Stack: TypeScript (strict mode) + HTML5 2D Canvas engine for sprite and grid rendering.
+* Hosting Target: Cloudflare Pages with edge-located Cloudflare Functions (/functions).
+* Global Delivery: Anycast Edge Network offering low-latency delivery globally, specifically validated for primary operations in Canada and the Maldives.
+
+
+________________
+
+
+2. Repository File Inventory (20 Files)
+The project repository comprises exactly 20 core configuration, engine, content, and edge execution files.
+
+
+File Path
+	Description & Purpose
+	exporter/export_world_state.py
+	Zero-token Python parser converting offline markdown reports and JSON handoffs into deterministic office state JSONs.
+	package.json
+	Project dependencies, Astro core scripts, TypeScript engine packages, and Cloudflare Wrangler integration commands.
+	tsconfig.json
+	Strict TypeScript compiler configuration with path aliases pointing to src/*.
+	astro.config.mjs
+	Primary Astro site configuration set to output: 'static' with Tailwind and icon integrations.
+	wrangler.toml
+	Cloudflare Pages and KV namespace binding configuration (CEO_WORLD_STATE).
+	src/data/brand_frame.json
+	Master brand context, operational parameters, persona assets, and visual color tokens.
+	src/layouts/BaseLayout.astro
+	Core HTML layout wrapper featuring responsive navigation, meta tags, and global style imports.
+	src/pages/index.astro
+	Phase 1 Landing Page presenting primary value propositions, hero section, and operational status.
+	src/pages/gallery.astro
+	Phase 2 Visual Portfolio showcasing generated media assets, prompt parameters, and brand showcases.
+	src/pages/posts/index.astro
+	Phase 3 Dynamic Content Hub rendering operational logs, team articles, and technical breakdowns.
+	src/pages/vlog.astro
+	Phase 4 Multimedia Center hosting video streams, synthetic avatar presentations, and audio logs.
+	src/components/WorldOfficeCanvas.ts
+	60 FPS HTML5 2D Canvas visual engine for rendering the 12x8 isometric/top-down office environment, sprite animations, and interactive collision layers.
+	src/pages/world.astro
+	Public spectator route rendering the WorldOfficeCanvas connected to public telemetry endpoints.
+	src/pages/ceo.astro
+	Secure executive portal rendering internal state controls, approval buttons, and bottleneck metrics.
+	functions/api/ceo/state.ts
+	Cloudflare Edge Function delivering private state data read directly from Cloudflare KV.
+	functions/api/ceo/gate-action.ts
+	Cloudflare Edge Function processing Approve/Revision dispatches back to GitHub Actions via repository events.
+	.github/workflows/sync-world-state.yml
+	GitHub Actions workflow executing export_world_state.py and pushing telemetry updates upon commit or dispatch.
+	public/data/world_state.json
+	Sanitized public state snapshot parsed by Python and consumed by the /world route.
+	private/ceo_state.json
+	Confidential administrative state containing sensitive stage details, user logs, and pending actions.
+	README.md
+	Developer onboarding documentation, local installation commands, and operational setup overview.
+	
+
+________________
+
+
+3. Zero-Token Python State Exporter
+The state generation mechanism operates via exporter/export_world_state.py. It executes deterministic string parsing and regular expression extraction across markdown logs and handoff files, incurring zero LLM token consumption.
+Input Sources & Grid Mapping
+The exporter reads from two primary local file sources:
+
+
+1. Agent_Handoffs/*.json: Standardized agent state transition files.
+2. CEO Executive Report - Team Assistance Operations: Operational markdown logs detailing pipeline milestones.
+
+
+It maps agent activities onto a virtual 12x8 Office Grid (X: 0..11, Y: 0..7).
+
+
+  [0,0] ---------------------------------- [11,0]
+    |   [Zone A: Ops]     [Zone B: Dev]     |
+    |   (X: 1-4, Y: 1-3)  (X: 7-10, Y: 1-3)  |
+    |                                       |
+    |   [Zone C: Media]   [Zone D: Review]  |
+    |   (X: 1-4, Y: 4-6)  (X: 7-10, Y: 4-6)  |
+  [0,7] ---------------------------------- [11,7]
+Two-Tier Privacy Data Split
+To guarantee security, the script generates two distinct JSON artifacts:
+
+
+* public/data/world_state.json (Public Telemetry): Contains sprite visual coordinates, public XP totals, unlocked trophies, active agent animation states (e.g., WORKING, IDLE, CELEBRATING), and non-sensitive project velocity flags.
+* private/ceo_state.json (Confidential Executive Telemetry): Contains exact bottleneck parameters, unredacted feedback strings, stage gate decision payload markers, pending approval cryptographic tokens, and direct operational metrics.
+Gamification: XP & Quality Streak Rules Engine
+The exporter calculates team performance metrics based on deterministic state flags:
+
+
+* Production Batch Execution: +10 XP awarded upon completing a Stage 0 production run.
+* First-Pass Quality Approval: +50 XP awarded when a deliverable is approved on the first submission. Triggers a Quality Streak Badge when consecutive first-pass approvals streak >= 2.
+* Revised Approval: +25 XP awarded when a deliverable is approved after single-round revision.
+* Final Scenario Milestone: +100 Team XP (+20 XP distributed to each agent persona) and unlocks the Archive Trophy item upon formal approval of 04_final_scenario.
+Deterministic Bottleneck Alert Codes
+When system parameters exceed defined thresholds, export_world_state.py injects alert flags into the state payload:
+
+
+{
+  "alerts": [
+    {
+      "code": "GATE_STALLED_24H",
+      "severity": "HIGH",
+      "message": "Stage gate decision pending for > 24 hours. auto_approve=False enforced."
+    },
+    {
+      "code": "BRAND_FRAME_INCOMPLETE",
+      "severity": "MEDIUM",
+      "message": "Required visual token missing from src/data/brand_frame.json."
+    },
+    {
+      "code": "TEST_BATCH_ACTIVE",
+      "severity": "INFO",
+      "message": "System running under non-production test batch parameters."
+    }
+  ]
+}
+
+________________
+
+
+4. Dual Access Modes
+The application enforces a strict separation between public visual telemetry and administrative executive control.
+
+
++-----------------------------------------------------------------------------------+
+|                                 USER REQUEST                                      |
++-----------------------------------------------------------------------------------+
+                                         |
+                    +--------------------+--------------------+
+                    |                                         |
+                    v                                         v
+         GET /world (Public Spectator)              GET/POST /ceo (Executive)
+                    |                                         |
+                    v                                         v
+     Fetches public/data/world_state.json        Cloudflare Zero Trust Access
+        (60s Polling + ETag Cache)                            |
+                    |                              [ Authenticated Identity ]
+                    v                                         |
+         Renders HTML5 Canvas Engine                          v
+                                                Reads KV: CEO_WORLD_STATE
+                                                              |
+                                                              v
+                                                Dispatches via /api/ceo/gate-action
+                                                              |
+                                                              v
+                                                   GitHub repository_dispatch
+Route 1: /world (Public Watcher Mode)
+* Access Level: Unauthenticated / Public.
+* Target Data: /data/world_state.json.
+* Mechanism: Client-side JavaScript polls the static JSON asset every 60 seconds. Uses standard HTTP ETag and If-None-Match headers. If the state has not changed, the server returns 304 Not Modified, consuming negligible client and network resources.
+* UI Component: src/components/WorldOfficeCanvas.ts reads the parsed JSON grid state and renders character sprites, pathing animations, and decorative office assets on an HTML5 2D Canvas.
+Route 2: /ceo (Authenticated CEO Gate Control)
+* Access Level: Protected via Cloudflare Zero Trust Access (Identity Provider SSO / One-Time PIN).
+* Target Data Endpoint: /functions/api/ceo/state.ts querying the Cloudflare KV Namespace CEO_WORLD_STATE.
+* Action Dispatch Endpoint: /functions/api/ceo/gate-action.ts.
+* Operational Flow:
+   1. Authenticated executive views private state data, unredacted pipeline bottlenecks, and active stage gate prompts.
+   2. Executive clicks Approve or Request Revision.
+   3. /api/ceo/gate-action.ts receives the POST payload containing action metadata.
+   4. The Edge Function uses GITHUB_PAT (Personal Access Token) to dispatch a repository_dispatch webhook event (event_type: "ceo_gate_decision") directly to the GitHub repository.
+   5. GitHub Actions executes the downstream build or revision workflow, maintaining auto_approve=False compliance.
+
+
+________________
+
+
+5. Step-by-Step Deployment Runbook
+Follow these sequential steps to deploy the infrastructure from scratch.
+Step 1: GitHub Repository Initialization
+1. Extract team-assistance-website-phase1-4.zip locally.
+2. Create a new Private GitHub repository named team-assistance-website.
+3. Initialize git, commit all files, and push to the primary branch:
+
+
+git init
+git branch -M main
+git remote add origin git@github.com:<YOUR_ORG>/team-assistance-website.git
+git add .
+git commit -m "feat: initial release of Phase 1-4 website and WORLD OF YOU canvas engine"
+git push -u origin main
+Step 2: Cloudflare Pages Setup
+1. Log in to the Cloudflare Dashboard.
+2. Navigate to Workers & Pages > Create Application > Pages > Connect to Git.
+3. Select the team-assistance-website repository.
+4. Configure Build Settings:
+   * Framework Preset: Astro
+   * Build Command: npm run build
+   * Build Output Directory: dist
+5. Click Save and Deploy.
+Step 3: Cloudflare KV Namespace Binding
+1. In Cloudflare Dashboard, navigate to Workers & Pages > KV.
+2. Click Create a Namespace and name it CEO_WORLD_STATE. Note the generated Namespace ID.
+3. Navigate back to Workers & Pages > Pages > team-assistance-website > Settings > Functions.
+4. Scroll down to KV Namespace Bindings and click Add binding:
+   * Variable Name: CEO_WORLD_STATE
+   * KV Namespace: Select CEO_WORLD_STATE.
+5. Update local wrangler.toml file with the ID:
+
+
+name = "team-assistance-website"
+pages_build_output_dir = "dist"
+
+
+[[kv_namespaces]]
+binding = "CEO_WORLD_STATE"
+id = "<YOUR_KV_NAMESPACE_ID>"
+Step 4: Secure /ceo Routes via Cloudflare Zero Trust Access
+1. Navigate to Cloudflare Zero Trust Dashboard > Access > Applications.
+2. Click Add an Application > Self-Hosted.
+3. Configure Application Settings:
+   * Application Name: CEO Executive Control Portal
+   * Domain: <your-pages-subdomain>.pages.dev (or custom domain)
+   * Path Rules: Protect both /ceo and /api/ceo/*
+4. Define Access Policies:
+   * Policy Name: CEO Only Access
+   * Action: Allow
+   * Include Rule: Emails -> Enter the authorized CEO email address(es).
+5. Save the policy. Unauthenticated access attempts to /ceo will now be blocked at the edge and redirected to the login gateway.
+Step 5: Configure GitHub Secrets & PAT Integration
+1. Generate a GitHub Personal Access Token (Fine-Grained or Classic) with repo and workflows permissions.
+2. In the GitHub Repository, navigate to Settings > Secrets and variables > Actions.
+3. Add the following Repository Secret:
+   * Name: CLOUDFLARE_API_TOKEN (used for deployment pushes if needed)
+4. In the Cloudflare Pages Dashboard, navigate to Settings > Environment Variables.
+5. Add the production environment variable:
+   * Variable Name: GITHUB_PAT
+   * Value: Paste your generated GitHub Personal Access Token.
+6. Trigger a manual sync workflow from GitHub Actions or push a test commit to verify end-to-end execution:
+
+
+git commit --allow-empty -m "ci: verify dual-layer deployment pipeline"
+git push origin main
+

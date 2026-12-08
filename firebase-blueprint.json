@@ -1,0 +1,142 @@
+{
+  "entities": {
+    "Workspace": {
+      "title": "Client Intake & Pipeline Workspace",
+      "description": "Shared client dossier, Brand Frame 7/7, competitor & social audits, 3-stage specialist outputs, and GOV-01 CEO approval state.",
+      "type": "object",
+      "properties": {
+        "workspaceId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "clientBrandName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "clientInstagram": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "clientYoutube": {
+          "type": "string",
+          "maxLength": 240
+        },
+        "clientGoals": {
+          "type": "string",
+          "maxLength": 4000
+        },
+        "uploadedFileNames": {
+          "type": "array",
+          "description": "Bounded list of uploaded client file names (max 10; binary content is never stored in Firestore)."
+        },
+        "brandFrame": {
+          "type": "object",
+          "description": "7-parameter Brand Frame configuration map."
+        },
+        "synthesis": {
+          "type": "object",
+          "description": "Structured client intake synthesis including competitors and Instagram/YouTube audits."
+        },
+        "stage1Output": {
+          "type": "object",
+          "description": "Stage 1 Market Analyzer handoff packet."
+        },
+        "stage2Output": {
+          "type": "object",
+          "description": "Stage 2 Content Creator handoff packet."
+        },
+        "stage3Output": {
+          "type": "object",
+          "description": "Stage 3 Scenario Writer handoff packet."
+        },
+        "operatorApprovedStages": {
+          "type": "object",
+          "description": "Stage-by-stage operator verification flags before CEO GOV-01 signoff."
+        },
+        "ceoEmail": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160
+        },
+        "operatorEmail": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160
+        },
+        "ceoReviewStatus": {
+          "type": "string",
+          "enum": ["draft", "pending_review", "needs_revision", "approved"]
+        },
+        "ceoNotes": {
+          "type": "string",
+          "maxLength": 2000
+        },
+        "ceoReviewedBy": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "createdByUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "createdByEmail": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160
+        },
+        "updatedByUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "updatedByEmail": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "workspaceId",
+        "clientBrandName",
+        "clientInstagram",
+        "clientYoutube",
+        "clientGoals",
+        "uploadedFileNames",
+        "brandFrame",
+        "synthesis",
+        "stage1Output",
+        "stage2Output",
+        "stage3Output",
+        "operatorApprovedStages",
+        "ceoEmail",
+        "operatorEmail",
+        "ceoReviewStatus",
+        "ceoNotes",
+        "ceoReviewedBy",
+        "createdByUid",
+        "createdByEmail",
+        "updatedByUid",
+        "updatedByEmail",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/workspaces/{workspaceId}": {
+      "schema": { "$ref": "#/entities/Workspace" },
+      "description": "Shared client workspaces operated by s.afshar.et@gmail.com and reviewed/approved by CEO milad.gh.alavijeh@gmail.com."
+    }
+  }
+}

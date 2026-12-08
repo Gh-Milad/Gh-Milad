@@ -1,0 +1,33 @@
+{
+  "message_id": "482de6af-7b98-40d9-ad1f-42608a560521",
+  "timestamp_utc": "2026-11-25T22:35:24.626954+00:00",
+  "sender": "ingestion_pipeline",
+  "recipient": "downstream_consumer",
+  "status": "ready",
+  "payload": {
+    "batch_id": "batch_1795646124",
+    "created_at_utc": "2026-11-25T22:35:24.626883+00:00",
+    "total_sources": 1,
+    "total_items": 1,
+    "packets": [
+      {
+        "source_platform": "drive_persistence_test",
+        "source_identifier": "local_test_01",
+        "title": "Google Drive Persistence Verification",
+        "collected_at_utc": "2026-11-25T22:35:24.626712+00:00",
+        "view_count": 1000,
+        "like_count": 120,
+        "comment_count": 1,
+        "items": [
+          {
+            "item_id": "test_1",
+            "author": "@test_user",
+            "text": "Confirming Drive JSON persistence across Colab sessions.",
+            "like_count": 15,
+            "published_at": "2026-11-25T22:35:24.626740+00:00"
+          }
+        ]
+      }
+    ]
+  }
+}

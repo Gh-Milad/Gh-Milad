@@ -1,0 +1,222 @@
+﻿Identity Blueprint for TEAM ASSISTANTS
+TEAM ASSISTANTS is best defined as a brand-agnostic Multi-Tenant AI Operations Studio and Glass-Box Workforce Platform that allows a solo founder or small team to run five specialized AI roles (Office Manager, Technical Assistant, Market Analyzer, Content Creator, and Scenario Writer) through deterministic Google Sheets controls, dual-format handoff contracts, and a live 2D virtual office (WORLD OF YOU) hosted at $0/month1. The identity gap you face right now stems directly from a structural milestone in your workspace: on December 1, 2026 (REP-03), your first pilot project (HUNA, a contemporary fashion brand) was decoupled into its own shared workspace (HUNA AI Assistants), and the parent Brand Frame inside CEO Executive Report - Team Assistance Operations was intentionally reset to 0 / 7 blank fields1. Defining TEAM ASSISTANTS means codifying the distinct engineering and governance DNA already embedded in your code and operating rules so the parent platform stands independently from any single client brand1.
+Synthesizing workspace forensics, human–AI trust research, empirical marketing literature, and the creator-economy frameworks tied to your sample video (EwVfILFo1wQ), the strongest public identity is an Interest Bank ("Build-in-Public") AI Operations Lab anchored in the contrarian thesis "Glass-Box Orchestration: deterministic code handles the plumbing, specialists draft inside narrow contracts, and humans hold the keys, the audit trail, and the final signature"1. Visually and verbally, this identity replaces generic AI hype with calm, architectural clarity—pairing crisp neutral surfaces and competence-associated slate/cobalt blues with restrained terracotta operational alerts, while avoiding the purple gradients, glowing neon cards, and generic copy flagged in 2026 web-design audits4.
+Two factual and governance boundaries apply throughout this blueprint. First, while the TEAM ASSISTANTS chat and operational audit log was examined in full1, the external files inside NotebookLM and Google Drive (such as the full Specialist 1–3 manuals, the trashed Technical Assistant manual, and HUNA markdown documents)9, the deployed site at team-assistance-website.pages.dev10, and the spoken transcript of EwVfILFo1wQ11 could not be inspected directly; additionally, competitive pricing and capability comparisons rely on 2026 vendor documentation and competitor comparison blogs rather than independent benchmarks13. Second, in strict compliance with GOV-01 (auto_approve=False), zero Drive files or spreadsheets were altered1; the proposed seven-field Brand Frame options and cross-team questions below are staged for your review and explicit Approved sign-off.
+Workspace Forensics and Naming Architecture
+Inspecting the recorded TEAM ASSISTANTS history reveals an unusually coherent operational philosophy that was previously obscured by fashion phrasing left over from the HUNA pilot1. Every tool built across the workspace enforces four behavioral pillars: human sovereignty (GOV-01, blocking any Drive, Sheet, or code mutation without explicit Approved sign-off), zero-token determinism (executing Drive API transfers, Google Sheets logs, and world_state.json telemetry exports in Python at 0 LLM tokens), strict role boundaries (SCOPE LOCK, prohibiting Market Analyzer from coding and isolating Technical Assistant from copywriting), and plain-language observability (REP-01 dual-layer reporting paired with the /world Watcher Mode view)1. Rather than another prompt wrapper, you have built a sovereign, auditable company simulation environment engineered to survive free-tier quotas and mobile VPN constraints, alongside a standby Social & Community Ops connector (Sift MCP) awaiting Personal OAuth (PKCE S256)1.
+
+
+Workspace Domain
+	Verified Clues From Accessible Logs
+	Unverified or Inaccessible Scope
+	Identity Creation Implication
+	Multi-Tenant Separation (REP-03)
+	Parent TEAM ASSISTANTS (Team Assistance/) decoupled from Subsidiary #1 HUNA (Shared / HUNA / HUNA AI Assistants/ with SHAR AFSHAR) on Dec 1, 2026 (22:45 UTC); Parent Brand Frame reset to 0 / 7 blank1.
+	Full markdown specs in HUNA (SKILL.md, brand-and-collections.md) could not be read directly9.
+	Parent platform identity must remain strictly brand-agnostic (software, workflow operations, and education), never tied to apparel1.
+	Founder Profile (Gh-Milad)
+	GitHub owner Gh-Milad; bilingual English and Persian leadership; operates across iPad, Windows, Colab, and Drive; insists on zero manual busywork and @absolute-mode conciseness1.
+	Founder biography text and personal photos intended for / and /gallery were inaccessible9.
+	Brand voice should combine technical candor and practical bilingual founder transparency without fluff1.
+	Website and Virtual Office (WORLD OF YOU)
+	20-file Astro starter archive (team-assistance-website-phase1-4.zip, 23,521 bytes) deployed on Cloudflare Pages ($0/mo); routes /, /gallery, /posts, /vlog, /world (Watcher Mode), and /ceo (SHA-256 + KV gated)1.
+	Live UI copy, CSS styles, and sprite artwork on team-assistance-website.pages.dev could not be crawled9.
+	Public site requires a unified visual palette and narrative connecting the founder blog/vlog to the 2D virtual office1.
+	Colab Pipeline and Handoff Bus
+	25-cell Team_Assistance_Modular_Pipeline.ipynb (gemini-3.8-flash), Pydantic contracts, dual .json/.md handoffs; 01_data_to_market stalled over 24 hours on test batch batch_1795647127 (@test_user, 15 likes)1.
+	Full prompts in Specialist 1–3 docs and trashed Technical Assistant - Complete Code & Operations Manual unavailable9.
+	Pipeline plumbing is verified (API_OK), making populated Brand Frame parameters and real Stage 0 audience data the primary unlock1.
+	Governance and Telemetry Labels
+	GOV-01 (auto_approve=False), REP-01 dual-layer reporting, VITO Pipeline Execution Log inside Operations Log, and Watchinger refined into Watcher Mode1.
+	Internal meaning of VITO and full Sift MCP setup guide could not be retrieved from external Notebook sources9.
+	Public naming must clearly separate the platform brand, the 2D interface, and internal log labels1.
+	Before scaling external content, you also need to resolve an accidental naming sprawl across five labels found in the workspace: TEAM ASSISTANTS, Team Assistance, WORLD OF YOU, Watcher Mode (formerly Watchinger), and VITO1. Without a clear naming hierarchy, visitors landing on /, /vlog, and /world will struggle to understand whether they are viewing an agency, a game, or an internal log.
+
+
+Existing Label
+	Current Workspace Role
+	External Market and Lexical Audit
+	Recommended Brand Role
+	TEAM ASSISTANTS
+	NotebookLM workspace name (d059ae8a...) and parent platform umbrella1.
+	Commercial searches show the descriptive phrase "Team Assistants" / "team assistance" used generically in AI agency and workflow copy18, limiting standalone brand distinctiveness.
+	Primary Working Studio and Platform Name (standardize on TEAM ASSISTANTS in public headers; keep Team Assistance strictly as the legacy Drive/repository slug).
+	WORLD OF YOU
+	2D virtual office visualization on /world and /ceo1.
+	Available USPTO record snippets list musical work copyrights for similar phrases (PA0000441364, PA0001298821) alongside conversational usage20; no formal trademark clearance search was conducted.
+	Flagship Product Interface Name (WORLD OF YOU by TEAM ASSISTANTS)—strongest candidate for memorable visual differentiation, subject to formal trademark clearance before registration1.
+	Watcher Mode (Watchinger)
+	Read-only public telemetry view on /world1.
+	Watchinger uses non-standard English morphology, collides phonetically with Hostinger, and fights autocorrect against Watcher1.
+	Retire Watchinger permanently; retain Watcher Mode exclusively as the public read-only observation mode inside /world1.
+	VITO
+	Header inside Operations Log (VITO Pipeline Execution Log)1.
+	Strong real-world overlap in B2B marketing, branding, and agentic AI design (Vito Curcuru, Vito Mansilla, Vito Peleg, VITO Global)23.
+	Keep Internal Until Verified: Confirm with the Office Manager whether VITO is an internal acronym before exposing it on public pages.
+	Competitive Landscape and Market Positioning
+No independent third-party benchmark comparing AI workforce platforms was found in the available 2026 literature; published capability comparisons and pricing tiers below trace to vendor marketing pages and competitor comparison blogs (such as Spiritt, Crew, SoGood, Marblism, Cyndra, and Lindy), and should be weighed accordingly13. Even with that caveat, 2026 vendor positioning reveals a clear structural divide between closed "AI helper" suites aimed at non-coders and engineering-heavy agent frameworks14.
+
+
+Market Segment
+	Representative 2026 Tools
+	Vendor-Reported Pricing and Limitations
+	TEAM ASSISTANTS Differentiation
+	Fixed Helper Suites
+	Sintra, Marblism, Lindy13
+	SoGood's comparison blog lists Sintra at $39/mo for 12 helpers with shallower memory than Lindy15; Marblism's competitor blog cites May 2026 Trustpilot complaints over a 250-credit cap, burned credits on failed tasks, and lack of direct helper-to-helper handoffs16. Spiritt lists Lindy Team from $49.99/user/month (and Marblism lists tiers up to $199.99/mo, noting a ~4.9/5 G2 rating versus ~2.4/5 on a small Trustpilot sample)13.
+	Runs on your own Gemini API key and Colab runtime, pairing 0-token Python automation with explicit .json/.md handoffs (01 → 04)1.
+	No-Code Agent Builders
+	Relevance AI, Gumloop, Zapier Agents13
+	Spiritt and Crew report Relevance AI sells only an Enterprise plan via sales as of November 2026 with no public self-serve pricing (Lindy's review blog earlier listed $29/month alongside busy-UX feedback and 4.3/5 on G2 from 20 reviews)13. SoGood's vendor blog contends non-technical founders often abandon complex builder canvases within weeks15.
+	Replaces complex visual node canvases with one 7-cell Google Sheets control tab (Brand Frame) that a non-coder can edit safely without touching Python1.
+	Code-First Agent Frameworks
+	CrewAI, LangGraph, n8n13
+	CrewAI requires defining Python roles, goals, and tools in code (Lindy notes 4.2/5 on G2 from 21 reviews, calling the sample thin, and cites user feedback on configuration complexity)15. Pure code pipelines offer minimal visibility to non-technical stakeholders15.
+	Pairs modular Python schemas with executive Sheets reporting (CEO Desk) and the /world 2D virtual office so non-coders see status visually1.
+	Managed AI Workforces
+	Crew, SPIRITT, Cyndra13
+	Crew advertises 108 specialist roles across 9 departments on its own site14; Cyndra advertises managed agents starting at $50/mo on its blog27. Memory, execution traces, and workflow controls reside inside vendor-hosted SaaS environments13.
+	Sovereign $0/month Stack: Files, prompts, handoffs, and web deployment stay inside your Google Drive, GitHub, and Cloudflare Pages accounts1.
+	Across all four tiers, market demand splits between ease of use without visibility and technical power without accessibility. TEAM ASSISTANTS sits directly in that middle gap: a human-controlled workspace where non-technical founders direct operations through familiar spreadsheets while engineers retain full Python modularity underneath1.
+Scientific Foundations: Trust, Multi-Agent Design, and Color
+Groundwork from human–computer interaction, cognitive psychology, multi-agent systems research, and empirical marketing explains why your existing system architecture works—and dictates how the external brand should look and speak.
+Human-AI Trust and Deterministic Governance
+Foundational automation research by Lee and See (2004) in Human Factors established that poorly designed automated systems induce either over-trust (misuse)—relying blindly on flawed outputs—or under-trust (disuse)—abandoning useful tools when behavior feels unpredictable, undermining human–AI teaming28. Complementary human-centered design frameworks—including Amershi et al.'s (CHI 2019) Guidelines for Human-AI Interaction and Shneiderman's (2020) human-centered AI principles—emphasize calibrating mental models, surfacing uncertainty, and preserving meaningful human control and autonomy30. Your mandatory GOV-01 gate (needs_review checkpoints between stages) and REP-01 plain-language summaries translate these academic principles directly into daily workflow mechanics1.
+Social and multi-agent psychology reinforces why structuring distinct specialist personas matters operationally. In social cognition, Fiske, Cuddy, Glick, and Xu (2002) demonstrated that interpersonal evaluation operates along two core dimensions—warmth and competence—with direct and mediating effects on downstream social judgment32. Extending this lens to multi-agent software, the 2026 arXiv preprint Agent Social Affordance Framework (ASAF) models agent identity not as superficial decoration, but as a collaboration interface operating through three mechanisms: Identity Signaling, Behavioral Priming, and Collaborative Governance33. Crucially, the ASAF preprint notes that low-persistence persona designs—Tier 1 (Pure Prompt Injection), which suffers reasoning drift across turns, and Tier 2 (Persistent Memory), which lacks structured cross-agent auditing—struggle in multi-agent human-in-the-loop workflows33. Your architecture already guards against those failure modes by isolating roles with Pydantic output contracts and running 4x/day Office Manager audits (08:00 AM, 12:00 PM, 04:00 PM, 08:00 PM)1.
+Empirical agent benchmarks summarized in a 2026 research compilation (papers.lunadong.com) further validate your strict engineering rules3. That compilation notes that the OpenAgentSafety (2026) evaluation found prominent LLMs behaved unsafely in 49–73% of safety-vulnerable tasks even under benign user intents—underscoring the shift away from prompt-only rules toward deterministic execution governance enforced outside the LLM before any tool call runs3. On efficiency, the same survey highlights AWO (2026), which compiled redundant execution traces into deterministic meta-tools to reduce LLM calls by up to 11.9%, and ToolScope (2025), which merged redundant tools via graph analysis to shrink context size by 99.9% while improving tool-selection accuracy by +34.6%3. Finally, multi-agent systems such as MetaGPT (Hong et al., 2024) and ChatDev (Qian et al., 2023)—whose January 2026 ChatDev 2.0 (DevAll) release is documented in community wiki records as rendering a pixel-art virtual office via the HTML Canvas 2D API—establish clear architectural precedent for uniting structured role handoffs with a 2D virtual office like WORLD OF YOU1.
+Brand Prism, Color Psychology, and Anti-Cliché Web Design
+Industry brand-architecture guides such as Kapferer's Brand Identity Prism evaluate coherence across six elements, linking internal culture and personality to external physique37. Internally, TEAM ASSISTANTS' culture is defined by cost discipline ($0/mo hosting, 0-token deterministic helpers), role accountability, and candid human oversight1. Externally, visual design must express that exact technical competence without triggering automatic skepticism.
+In peer-reviewed marketing research, Labrecque and Milne (2012) ("Exciting red and competent blue: The importance of color in marketing", Journal of the Academy of Marketing Science, 40(5), 711–727) investigated empirical color-personality associations in marketing4, while secondary behavioral summaries citing their work note that preferred colors can influence consumer product choice through emotional priming (even as findings on memory recall in learning settings remain mixed)4. Pairing this competence-blue framing with 2026 web-design audits reveals what TEAM ASSISTANTS must explicitly reject. Multiple 2026 design-forensics checklists (koso.ai, deslopmydesign.com, unslop-ui-skill) identify stacked "AI slop" tells: purple, violet, or indigo gradients; gradient headline fills; glowing blurred blobs; frosted glassmorphism cards; dark-mode pages lit by neon cyan or purple accents; low-contrast body copy failing WCAG AA 4.5:1; generic pill badges above centered headlines; and three identical icon cards6.
+Equally important, koso.ai points out that warm cream backgrounds became the overused "anti-slop" default in 2026 (flagging default cream as a minor tell when stacked with template elements)6, while deslopmydesign.com advises deriving colors directly from authentic product visuals and assigning one accent color a clear functional job7. For TEAM ASSISTANTS, the cleanest synthesis—proposed here as a deliberate design configuration rather than a pre-tested aesthetic constant—is a crisp light slate/white editorial canvas (#FFFFFF / #F8FAFC), anchored by deep architectural navy (#162A45) and competent cobalt (#1D4ED8) for primary actions, paired with functional terracotta (#D95D39) reserved strictly for needs_review gates and alerts, verified green (#15803D) for Approved states, and authentic photography and live WORLD OF YOU screenshots instead of stock vectors or glowing dark cards1.
+Creator-Economy Blueprint From the Sample Source
+Your sample source—Modern Millie's (@MillieAdrian) three-hour video "This is how you'll become a content creator in 2026 (FULL MASTERCLASS)" (EwVfILFo1wQ, published January 15, 2026; 03:05:10 duration; 1.8 million views, 51K likes, and 3.2K comments as of late 2026)—provides the public growth blueprint behind your website's /posts and /vlog channels11. Because the full spoken transcript of EwVfILFo1wQ was unavailable11, the actionable architecture below draws on the official video description, Modern Millie's published curriculum materials (The BSP Model®)39, and practitioner podcast notes and third-party course transcripts summarizing Caleb Ralston's personal-brand masterclass (Ch4Sl0POBhU), which Millie explicitly cites as the inspiration for her masterclass2.
+Modern Millie's BSP Model (Build → Scale → Profit) prescribes sequencing brand foundations before distribution or monetization39. In Phase 1 (Build), creators define platform fit, niche positioning, brand colors, tone, and messaging before scaling, while building an owned audience (an email list and lead magnet) so algorithm changes cannot wipe out reach39. In Phase 2 (Scale), consistent workflows extend across Instagram, YouTube, and TikTok, supported in Millie's program by an AI Creator Assistant trained on the underlying system39. In Phase 3 (Profit), revenue diversifies across digital templates, courses, and brand partnerships39. Notice how cleanly your existing Astro routes map onto this sequence: /, /gallery, /posts, and /vlog establish the owned Build hub while your Python pipeline fuels multi-platform Scale and isolated client templates like HUNA enable future Profit1.
+Practitioner summaries of Caleb Ralston's Personal Brand Masterclass supply four operational mechanisms that directly answer how TEAM ASSISTANTS should speak while it is still being built2:
+1. Brand Journey Framework: Reverse-engineer content from four sequential questions—what business outcome you want, what reputation produces that outcome, what daily actions build that reputation, and which skills those actions require2.
+2. Interest Bank ("Student / Guinea Pig") vs. Credibility Bank ("Expert"): Third-party course notes on Ralston's model distinguish between an Expert drawing from a Credibility Bank (teaching proven commercial wins) and a Student building an Interest Bank (learning in public and acting as an honest "guinea pig" documenting live experiments without faking authority)2. Because TEAM ASSISTANTS is actively being created right now, publishing from the Interest Bank—openly sharing your Drive v3 shared-folder fix, your 0 / 7 reset after decoupling HUNA, and how 45-second scripted Reels operate at 0 wasted tokens—builds immediate credibility without exaggerating maturity1. As live deployments accumulate verified metrics, those results graduate into Content Creator's Brand Proof Bank (Credibility Bank)1.
+3. Contrarian Belief (Two-Column Exercise): Rather than seeking empty controversy, Ralston advises listing dominant niche conventions on the left and your genuine opposing operating belief on the right—such as his own rule of "optimizing for trust, not virality"2.
+4. 75-20-5 Content Ratio and Intentional Pairing: Notes on Ralston's framework propose dividing output into 75% Deep Content (solving concrete, painful problems for ideal buyers), 20% Niche-Wide Content (broader industry topics for discovery), and 5% Personal Content (human quirks and behind-the-scenes interests), reinforced by Intentional Pairing so visual aesthetics and collaborators consistently mirror the quality you want associated with your name2. This aligns with industry commentary from design studio Superside (2026), which highlights growing adoption of custom AI toolkits and boutique AI-skilled teams where human storytelling remains the core differentiator44.
+Proposed TEAM ASSISTANTS Identity and Seven-Field Brand Frame
+Combining workspace telemetry, trust science, and creator-economy positioning yields a coherent identity ready for your CEO Executive Report. Visually (physique), TEAM ASSISTANTS adopts a clean, light editorial architecture (#FFFFFF / #F8FAFC surfaces, #162A45 deep navy headers, #1D4ED8 cobalt primary actions, #D95D39 terracotta needs_review accents, and #15803D approved badges) targeting WCAG AA ≥4.5:1 text contrast and showcasing real Colab code, Google Sheets trackers, and WORLD OF YOU screenshots1. Verbally (personality and BRAND_VOICE), TEAM ASSISTANTS speaks as The Calm Chief Architect—blending REP-01 plain-language clarity with @absolute-mode brevity and high-competence, calibrated warmth1. Enforceable Do / Don't rules keep Content Creator grounded: Do lead with verifiable build details (0 LLM tokens for Drive sync, $0/month Cloudflare hosting, 25-cell Colab separation), admit system constraints candidly, and cite concrete workflow proofs; Don't open with greetings or filler, claim autonomous magic, or use overplayed AI buzzwords like "unlock," "supercharge," or "10x effortlessly" documented across generic SaaS copy1.
+
+
+Contrarian Positioning (Two-Column Exercise)
+	TEAM ASSISTANTS 20-Deliverable Cycle (75-20-5 Allocation)
+	Industry Dogma: "Buy 12 autonomous AI employees, hit generate, and run your business hands-free."15
+
+
+
+
+TEAM ASSISTANTS Belief: "Opaque autonomy causes reasoning drift and silent failure3. Run a glass-box AI team inside $0/month tools you own (Drive, Sheets, Colab, Cloudflare) where deterministic code handles plumbing, specialists draft inside strict contracts, and the human leader signs every gate."1
+	15 Deep Pieces (75%): Step-by-step system teardowns (01 → 04 Pydantic handoffs, 0-token Sheets logging, GOV-01 gates, anonymized multi-tenant architecture)1.
+
+
+
+
+4 Niche-Wide Pieces (20%): Market comparisons (Sintra/CrewAI/Relevance AI vs. owned stacks) and anti-slop engineering lessons2.
+
+
+
+
+1 Personal Piece (5%): Founder devlogs on /vlog and /gallery (Gh-Milad building across iPad/Windows in English and Persian)1.
+	Because you have not yet specified whether TEAM ASSISTANTS' public channels over the next two quarters will target creators and solo founders building their own AI teams (directly matching EwVfILFo1wQ11) or business clients commissioning isolated multi-tenant workspaces (matching the HUNA subsidiary model1), the table below provides concrete Brand Frame (B2:B8) drafts for both tracks. Notice the deterministic speech calculation for VIDEO_DURATION_SEC = 45: 45 seconds equals 0.75 minutes, so at Scenario Writer's 130–150 words-per-minute standard1, total spoken capacity is 0.75 × 130 = 97.5 to 0.75 × 150 = 112.5 words (~95–115 words total); reserving 3 seconds for the required ~3s opening visual/verbal hook leaves 42 seconds (0.70 minutes) of body speech, or 91–105 body words (0.70 × 130 to 0.70 × 150)—giving Content Creator's Cell 10 word-count check an exact mathematical bound1. Note also that the hex palettes listed below are proposed design values informed by color-competence framing and contrast guidelines4, not empirically benchmarked hex choices.
+Brand Frame Key (B2:B8)
+	Track 1: Build-in-Public AI Operations Lab (Recommended Default)
+	Track 2: Multi-Tenant B2B AI Agency and Simulation Studio
+	COMPANY_NICHE
+	Sovereign Multi-Agent AI Operations & Glass-Box Workflow Studio — teaching solo founders and creators how to build $0/month, human-governed AI teams using Google Workspace, Colab, and live 2D telemetry (WORLD OF YOU).
+	Multi-Tenant AI Workforce Architecture & Client Simulation Studio — building isolated, human-governed AI marketing and content teams (such as HUNA) with deterministic Python pipelines and executive Sheets reporting.
+	TARGET_AUDIENCE
+	Non-developer solo founders, digital creators, and small studio operators (English and Persian communities) frustrated by expensive black-box AI subscriptions who want transparent, editable workflows they own.
+	Boutique brand owners, e-commerce founders, and creative agencies seeking auditable, brand-isolated AI departments without enterprise SaaS lock-in or loss of data sovereignty.
+	BRAND_VOICE
+	Calm, architectural, transparent, and hype-free: combine REP-01 plain-language clarity with verifiable build metrics. Do: show exact limits, costs, and code proofs. Don't: use AI hype (unlock, supercharge), vague claims, or filler.
+	Authoritative, diagnostic, and structured: executive consulting clarity grounded in deterministic audit trails. Do: emphasize governance gates, token thrift, and tenant isolation. Don't: promise hands-free autonomy or use generic clichés.
+	BRAND_COLORS
+	Pure Paper White #FFFFFF, Crisp Ice Slate #F8FAFC, Architectural Navy #162A45, Competent Cobalt #1D4ED8, Terracotta Alert/CTA #D95D39, Verified Green #15803D (proposed palette; WCAG AA ≥4.5:1; zero purple gradients or neon dark mode).
+	Clean Slate White #F8FAFC, Deep Ink #0F172A, Competent Cobalt #1D4ED8, Signal Amber #D97706, Verified Green #15803D (proposed palette; WCAG AA ≥4.5:1; zero purple gradients or glassmorphism clutter).
+	TARGET_FORMAT
+	Dual-purpose educational post & short-form script: 3-second hook + 91–105 body words (95–115 total spoken words at 130–150 WPM) + structured social caption with 1 verified build proof and 1 save/comment CTA.
+	Executive case-study breakdown & Reels script: 3-second problem hook + 91–105 body words (95–115 total spoken words at 130–150 WPM) + concise B2B caption detailing architecture, governance, and risk control.
+	VIDEO_FORMAT
+	Instagram Reels & YouTube Shorts (9:16 vertical) + companion YouTube Devlogs (/vlog, 16:9).
+	LinkedIn / Instagram Reels (9:16 vertical) + YouTube Architecture Walkthroughs (/vlog, 16:9).
+	VIDEO_DURATION_SEC
+	45
+	45
+	Alignment Questions for the CEO and Workspace Agents
+Because several underlying documents (Specialist 1–3 manuals, team-assistance-website-phase1-4.zip code, and HUNA specs) remain outside the accessible chat log9 and core commercial choices rest with you, collecting targeted answers from you and each agent will lock down every remaining variable.
+
+
+Recipient
+	Focused Questions to Finalize Identity and Unblock Production
+	Operational and Strategic Dependency
+	CEO / Founder (Gh-Milad)
+	1. Between Track 1 (Creator and Operator Lab) and Track 2 (B2B Multi-Tenant Studio), which matches your primary goal for the next 6 months? 2. Should public content (/, /vlog, Reels) run in English, Persian, or separate bilingual streams? 3. What does VITO stand for in Operations Log? 4. Do you want to keep TEAM ASSISTANTS publicly despite generic SaaS overlap18, or elevate WORLD OF YOU / coin a distinct studio mark? 5. Are you willing to appear on camera for / and /vlog (Interest Bank build-in-public)?
+	Determines COMPANY_NICHE, TARGET_AUDIENCE, language routing, public naming hierarchy, and whether /vlog centers on founder storytelling or faceless UI walkthroughs1.
+	Office Manager
+	1. Has the 4x/day scheduled audit automation (08:00 AM, 12:00 PM, 04:00 PM, 08:00 PM) been wired via Apps Script or GitHub Actions yet? 2. Can you verify that the isolated 7 / 7 Brand Frame inside HUNA - Operations & Brand Control contains zero residual Parent references? 3. Should the trashed Technical Assistant - Complete Code & Operations Manual be restored or permanently superseded by Instructions?
+	Guarantees strict multi-tenant hygiene (REP-03), automates executive monitoring, and clears the broken Drive sync reported during earlier audits1.
+	Technical Assistant
+	1. What exact CSS palette, typography, and placeholder copy currently live inside team-assistance-website-phase1-4.zip and Gh-Milad/team-assistance-website? 2. How does export_world_state.py map BRAND_COLORS and agent room states inside /world (WORLD OF YOU)? 3. Has the exposed 12-scope classic GitHub PAT (ghp_...) been revoked and replaced with a minimal repo + workflow secret in Colab, and what blocks Sift MCP PKCE OAuth activation?
+	Ensures Brand Frame hex tokens align cleanly with Astro stylesheets without breaking world_state.json, while closing an active credential exposure1.
+	Market Analyzer (Specialist #1)
+	1. Once real Stage 0 audience data (such as comment exports from EwVfILFo1wQ and competing AI-workforce channels via Option A, or CSV files via Option B) replaces test batch batch_1795647127, what top three pain points recur most often? 2. Which frustrations (credit burn, prompt drift, setup abandonment15) draw the highest comment engagement?
+	Grounds COMPANY_NICHE and Content Creator angles in real audience phrasing rather than internal assumptions1.
+	Content Creator (Specialist #2)
+	1. Which verified internal engineering milestones belong in your initial Brand Proof Bank (for example, $0/mo Cloudflare KV deployment, 0-token Drive v3 shared-folder bypass, 25-cell Colab modularity)? 2. Does the 91–105 body-word ceiling (95–115 total spoken words at 45 seconds) integrate cleanly with the deterministic word-count check in Colab Cell 10 and Sheet E6?
+	Prevents unverified claims and enforces deterministic pacing before Stage 3 scripting1.
+	Scenario Writer (Specialist #3)
+	1. For 45-second vertical videos (~3s hook plus 130–150 WPM speech1), should the visual signature feature live WORLD OF YOU 2D agent motion paired with real Colab/Sheets captures instead of generic B-roll? 2. How should #D95D39 terracotta alert overlays and #162A45 navy title cards alternate for mobile readability?
+	Turns WORLD OF YOU into a recognizable visual signature (Intentional Pairing2) across every Reel and Vlog1.
+	Implementation Checklist Under GOV-01
+1. Reply to the five CEO alignment questions above (Track 1 vs. Track 2, language choice, VITO clarification, naming preference, and on-camera preference).
+2. Confirm with Technical Assistant that the exposed 12-scope GitHub PAT has been revoked and replaced in Colab Secrets, and collect the existing CSS tokens from team-assistance-website-phase1-4.zip1.
+3. Reply Approved with your chosen Track 1 or Track 2 Brand Frame edits so Office Manager writes B2:B8 into CEO Executive Report - Team Assistance Operations, advancing readiness from 0 / 7 to 7 / 71.
+4. Place real .csv/.json audience exports into Raw_Exports/ (or pass relevant YouTube IDs such as EwVfILFo1wQ into fetch_youtube_packet), run Stage 0 to replace test batch batch_1795647127, and approve 01_data_to_market so Market Analyzer produces your first grounded 02_market_to_content brief1.
+Works cited
+1. TEAM ASSISTANTS, uploaded:TEAM ASSISTANTS
+2. Personal Branding Masterclass | PDF - Scribd, https://www.scribd.com/document/1004730432/Personal-Branding-Masterclass
+3. AGENT Research Area Summary - Paper Radar, https://papers.lunadong.com/area/agent
+4. Effects of Favorite Colors on Behavior | PDF | Psychology - Scribd, https://www.scribd.com/document/856963458/colors
+5. Color associations with masculine and feminine brand personality, https://spectrum.library.concordia.ca/979896/
+6. AI Slop Detector: Check a Website or Your Writing for AI Tells | Koso, https://koso.ai/agents/ai-slop-detector
+7. Why Your AI-Built Website Looks Generic (and How to Fix It), https://deslopmydesign.com/no-nos
+8. unslop-ui-skill/TELLS.md at main - claudiusararu - GitHub, https://github.com/claudiusararu/unslop-ui-skill/blob/main/TELLS.md
+9. 10. https://team-assistance-website.pages.dev
+11. This is how you'll become a content creator in 2026 (FULL, https://yt.chop.dev/v/EwVfILFo1wQ
+12. https://m.youtube.com/watch?v=EwVfILFo1wQ&pp=ygUQY29udGVudCBjcmVhdGlvbg%3D%3D
+13. AI Workforce Platform: What It Is and the 9 Best (2026) - SPIRITT, https://spiritt.ai/resources/guides/what-is-an-ai-workforce-platform
+14. The best AI employee platforms in 2026, compared in depth, https://crewplatforms.com/guides/best-ai-employee-platforms
+15. AI Employees vs AI Agents: The Distinction That Matters - SoGood.ai, https://sogood.ai/blog/ai-employees-vs-ai-agents-2026
+16. 8 Best Sintra AI Alternatives in 2026 (Reviewed) - Marblism, https://www.marblism.com/blog/sintra-ai-alternatives
+17. 9 Best AI Agents in 2026: Tested for Business Use - Lindy, https://www.lindy.ai/blog/best-ai-agents
+18. LGX | Strategic Growth Partner | Strategy + Branding + Marketing, https://growwithlgx.com/
+19. Which AI Platforms Actually Complete the Work? - Doe, https://doe.so/info/blog/listicle/which-ai-platforms-actually-complete-the-work-instead-of-just-describing-how-you-d-do-it-yourself-d02da2
+20. In God we trust. By Michael Sweet, p.k.a. members of Stryper., https://uspto.report/copyright/uncategorized/PA0000441364
+21. Levosia Music Publishing intellectual property records - USPTO.report, https://uspto.report/company/levosia-music-publishing
+22. - COMMERCE, JUSTICE, SCIENCE, AND RELATED AGENCIES, https://www.govinfo.gov/content/pkg/CHRG-112shrg72305/html/CHRG-112shrg72305.htm
+23. How to Build a Simple Sales Pipeline for a Consulting Firm, https://consultvito.com/f/how-to-build-a-simple-sales-pipeline-for-a-consulting-firm
+24. #45: One Amazing Thing about Atarim with Vito Peleg - The Agile, https://agilebrandguide.com/46-one-amazing-thing-about-atarim-with-vito-peleg/
+25. About Vito Mansilla · AI and Agentic Experience Designer, https://vitomansilla.com/about-mobile
+26. Vito Global | International Business Development and Sales, https://vitoglobal.co/
+27. Top 10 Lindy AI Alternatives in 2026 (Ranked) - Cyndra, https://www.cyndra.ai/blog/lindy-ai-alternatives
+28. A Scope of Practice for Building and Governing Dynamic AI Systems, https://www.researchgate.net/publication/417016268_AI_Systems_Psychology_Part_I_A_Scope_of_Practice_for_Building_and_Governing_Dynamic_AI_Systems
+29. Self++: CO-DETERMINED AGENCY FOR HUMAN–AI SYMBIOSIS, https://arxiv.org/pdf/2603.28306
+30. Human-AI Interaction, https://humanaiinteraction.com/
+31. (PDF) The Missing Layer in Modern AI: Interpretation. A Narrative, https://www.researchgate.net/publication/411900243_The_Missing_Layer_in_Modern_AI_Interpretation_A_Narrative_Conceptual_Review
+32. Three Essays on Brand Communication and Consumer ... - Aisberg, https://aisberg.unibg.it/retrieve/e7a35388-91fb-45b4-a9f5-24f6bf98f1ec/Mangi%3F_Federico_1055723_PhDthesis.pdf
+33. Agentic Social Affordance Framework (ASAF) - arXiv, https://arxiv.org/pdf/2606.09832
+34. Oxygen - Learn AI - Miraheze, https://ai.miraheze.org/wiki/Oxygen
+35. Codified Context: Infrastructure for AI Agents in a Complex Codebase, https://arxiv.org/html/2602.20478v1
+36. A Lightweight Multi-Agent Framework for Automated Concrete, https://ijbemr.org/index.php/ber/article/view/99
+37. What is Brand Architecture? Models, Strategy, Examples - Appinio, https://www.appinio.com/en/blog/market-research/brand-architecture
+38. This is how you'll become a content creator in 2026 ... - YouTube, https://www.youtube.com/watch?v=EwVfILFo1wQ
+39. The BSP Model® | Build, Scale, & Profit as a Content Creator, https://itsmodernmillie.com/the-bsp-model
+40. It's Modern Millie | Online Educator, https://itsmodernmillie.com/
+41. Caleb Ralston - Personal Branding Masterclass - Apple Podcasts, https://podcasts.apple.com/no/podcast/caleb-ralston-personal-branding-masterclass-from-beginner/id1791782856?i=1000716687536&l=nb
+42. How to Build a Personal Brand (Full Course) - YouTube, https://www.youtube.com/watch?v=Ch4Sl0POBhU
+43. How to Become a Content Creator in 2026 - It's Modern Millie, https://itsmodernmillie.com/blog/how-to-become-a-content-creator-in-2026/
+44. New 8 AI Design Trends in 2026 for Enterprises Shaping Creativity, https://www.superside.com/blog/enterprise-ai-design-trends
+45. 5 ways to boost growth with AI for small business in 2026, https://www.ringcentral.com/us/en/blog/ai-small-business/
+46. Best Pitch Deck Examples — Best Pitch™, https://bestpitchdeck.com/

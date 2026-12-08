@@ -1,0 +1,8 @@
+{
+  "name": "Gh-Milad Profile",
+  "description": "TEAM ASSISTANTS & HUNA — Canonical AI Models, Pydantic/TypeScript Schemas, and Live Single-Call Validator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

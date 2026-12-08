@@ -1,0 +1,258 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null && request.auth.token.email_verified == true;
+    }
+
+    function isCeo() {
+      return isSignedIn() && request.auth.token.email == 'milad.gh.alavijeh@gmail.com';
+    }
+
+    function isOperator() {
+      return isSignedIn() && request.auth.token.email == 's.afshar.et@gmail.com';
+    }
+
+    function isTeamMember() {
+      return isCeo() || isOperator();
+    }
+
+    function isValidReviewStatus(status) {
+      return status in ['draft', 'pending_review', 'needs_revision', 'approved'];
+    }
+
+    function isValidOptionalMap(val) {
+      return val == null || val is map;
+    }
+
+    function isValidBrandFrameMap(bf) {
+      return bf is map
+        && bf.keys().hasAll([
+          'COMPANY_NICHE',
+          'TARGET_AUDIENCE',
+          'BRAND_VOICE',
+          'BRAND_COLORS',
+          'TARGET_FORMAT',
+          'VIDEO_FORMAT',
+          'VIDEO_DURATION_SEC'
+        ])
+        && bf.keys().hasOnly([
+          'COMPANY_NICHE',
+          'TARGET_AUDIENCE',
+          'BRAND_VOICE',
+          'BRAND_COLORS',
+          'TARGET_FORMAT',
+          'VIDEO_FORMAT',
+          'VIDEO_DURATION_SEC'
+        ])
+        && bf.COMPANY_NICHE is string && bf.COMPANY_NICHE.size() <= 500
+        && bf.TARGET_AUDIENCE is string && bf.TARGET_AUDIENCE.size() <= 500
+        && bf.BRAND_VOICE is string && bf.BRAND_VOICE.size() <= 500
+        && bf.BRAND_COLORS is string && bf.BRAND_COLORS.size() <= 300
+        && bf.TARGET_FORMAT is string && bf.TARGET_FORMAT.size() <= 300
+        && bf.VIDEO_FORMAT is string && bf.VIDEO_FORMAT.size() <= 200
+        && (bf.VIDEO_DURATION_SEC is int || bf.VIDEO_DURATION_SEC is string);
+    }
+
+    function isValidOperatorStagesMap(stages) {
+      return stages is map
+        && stages.keys().hasOnly(['stage1_market', 'stage2_content', 'stage3_scenario']);
+    }
+
+    function isValidWorkspace(data, workspaceId) {
+      return data.keys().hasAll([
+        'workspaceId',
+        'clientBrandName',
+        'clientInstagram',
+        'clientYoutube',
+        'clientGoals',
+        'uploadedFileNames',
+        'brandFrame',
+        'synthesis',
+        'stage1Output',
+        'stage2Output',
+        'stage3Output',
+        'operatorApprovedStages',
+        'ceoEmail',
+        'operatorEmail',
+        'ceoReviewStatus',
+        'ceoNotes',
+        'ceoReviewedBy',
+        'createdByUid',
+        'createdByEmail',
+        'updatedByUid',
+        'updatedByEmail',
+        'createdAt',
+        'updatedAt'
+      ]) && data.keys().hasOnly([
+        'workspaceId',
+        'clientBrandName',
+        'clientInstagram',
+        'clientYoutube',
+        'clientGoals',
+        'uploadedFileNames',
+        'brandFrame',
+        'synthesis',
+        'stage1Output',
+        'stage2Output',
+        'stage3Output',
+        'operatorApprovedStages',
+        'ceoEmail',
+        'operatorEmail',
+        'ceoReviewStatus',
+        'ceoNotes',
+        'ceoReviewedBy',
+        'createdByUid',
+        'createdByEmail',
+        'updatedByUid',
+        'updatedByEmail',
+        'createdAt',
+        'updatedAt'
+      ])
+      && data.workspaceId == workspaceId
+      && isValidId(data.workspaceId)
+      && data.clientBrandName is string && data.clientBrandName.size() >= 1 && data.clientBrandName.size() <= 160
+      && data.clientInstagram is string && data.clientInstagram.size() <= 160
+      && data.clientYoutube is string && data.clientYoutube.size() <= 240
+      && data.clientGoals is string && data.clientGoals.size() <= 4000
+      && data.uploadedFileNames is list && data.uploadedFileNames.size() <= 10
+      && (data.uploadedFileNames.size() == 0 || (data.uploadedFileNames[0] is string && data.uploadedFileNames[0].size() <= 200))
+      && isValidBrandFrameMap(data.brandFrame)
+      && isValidOptionalMap(data.synthesis)
+      && isValidOptionalMap(data.stage1Output)
+      && isValidOptionalMap(data.stage2Output)
+      && isValidOptionalMap(data.stage3Output)
+      && isValidOperatorStagesMap(data.operatorApprovedStages)
+      && data.ceoEmail is string && data.ceoEmail == 'milad.gh.alavijeh@gmail.com'
+      && data.operatorEmail is string && data.operatorEmail == 's.afshar.et@gmail.com'
+      && isValidReviewStatus(data.ceoReviewStatus)
+      && data.ceoNotes is string && data.ceoNotes.size() <= 2000
+      && data.ceoReviewedBy is string && data.ceoReviewedBy.size() <= 160
+      && data.createdByUid is string && data.createdByUid.size() >= 1 && data.createdByUid.size() <= 128
+      && data.createdByEmail is string && data.createdByEmail.size() >= 3 && data.createdByEmail.size() <= 160
+      && data.updatedByUid is string && data.updatedByUid == request.auth.uid
+      && data.updatedByEmail is string && data.updatedByEmail == request.auth.token.email
+      && data.createdAt is timestamp
+      && data.updatedAt is timestamp
+      && data.updatedAt == request.time;
+    }
+
+    function isOperatorWorkAction() {
+      return isTeamMember()
+        && existing().ceoReviewStatus != 'approved'
+        && incoming().ceoReviewStatus in ['draft', 'pending_review']
+        && incoming().ceoNotes == existing().ceoNotes
+        && incoming().ceoReviewedBy == existing().ceoReviewedBy
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'clientBrandName',
+          'clientInstagram',
+          'clientYoutube',
+          'clientGoals',
+          'uploadedFileNames',
+          'brandFrame',
+          'synthesis',
+          'stage1Output',
+          'stage2Output',
+          'stage3Output',
+          'operatorApprovedStages',
+          'ceoReviewStatus',
+          'updatedByUid',
+          'updatedByEmail',
+          'updatedAt'
+        ]);
+    }
+
+    function isCeoReviewAction() {
+      return isCeo()
+        && incoming().ceoReviewedBy == request.auth.token.email
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'ceoReviewStatus',
+          'ceoNotes',
+          'ceoReviewedBy',
+          'updatedByUid',
+          'updatedByEmail',
+          'updatedAt'
+        ]);
+    }
+
+    function isCeoFullEditAction() {
+      return isCeo()
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'clientBrandName',
+          'clientInstagram',
+          'clientYoutube',
+          'clientGoals',
+          'uploadedFileNames',
+          'brandFrame',
+          'synthesis',
+          'stage1Output',
+          'stage2Output',
+          'stage3Output',
+          'operatorApprovedStages',
+          'ceoReviewStatus',
+          'ceoNotes',
+          'ceoReviewedBy',
+          'updatedByUid',
+          'updatedByEmail',
+          'updatedAt'
+        ]);
+    }
+
+    match /workspaces/{workspaceId} {
+      allow get: if isValidId(workspaceId)
+        && isTeamMember()
+        && (resource.data.ceoEmail == request.auth.token.email
+          || resource.data.operatorEmail == request.auth.token.email);
+
+      allow list: if isTeamMember()
+        && (resource.data.ceoEmail == request.auth.token.email
+          || resource.data.operatorEmail == request.auth.token.email);
+
+      allow create: if isValidId(workspaceId)
+        && isTeamMember()
+        && isValidWorkspace(incoming(), workspaceId)
+        && incoming().createdByUid == request.auth.uid
+        && incoming().createdByEmail == request.auth.token.email
+        && incoming().createdAt == request.time
+        && (
+          isCeo()
+          || (
+            incoming().ceoReviewStatus in ['draft', 'pending_review']
+            && incoming().ceoNotes == ''
+            && incoming().ceoReviewedBy == ''
+          )
+        );
+
+      allow update: if isValidId(workspaceId)
+        && isTeamMember()
+        && isValidWorkspace(incoming(), workspaceId)
+        && incoming().createdByUid == existing().createdByUid
+        && incoming().createdByEmail == existing().createdByEmail
+        && incoming().createdAt == existing().createdAt
+        && (
+          isOperatorWorkAction()
+          || isCeoReviewAction()
+          || isCeoFullEditAction()
+        );
+
+      allow delete: if isValidId(workspaceId) && isCeo();
+    }
+  }
+}

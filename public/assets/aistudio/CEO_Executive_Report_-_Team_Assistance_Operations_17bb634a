@@ -1,0 +1,9 @@
+Parameter Key,CEO Value (Fill Before Run),Status,Consumed By (Pipeline Stage),Description & Guidance
+COMPANY_NICHE,,Empty,Cell 4 (Market Analyzer),"Primary industry, product category, and market positioning"
+TARGET_AUDIENCE,,Empty,Cell 4 (Market Analyzer),"Ideal customer profile, demographics, and core needs"
+BRAND_VOICE,,Empty,Cell 5A (Content Creator),"Tone, style, and vocabulary rules"
+BRAND_COLORS,,Empty,Cell 5B (Scenario Writer),Visual palette and aesthetic direction for scenes and graphics
+TARGET_FORMAT,,Empty,Cell 5A (Content Creator),"Exact word count & structural sections (e.g., spoken hook + 90-word Reel script + scannable caption)"
+VIDEO_FORMAT,,Empty,Cell 5B (Scenario Writer),Video aspect ratio and platform format
+VIDEO_DURATION_SEC,,Empty,Cell 5B (Scenario Writer),Target runtime in seconds
+PIPELINE_READINESS,0 / 7 Filled,Blocked,VITO Colab Pipeline (Cells 4 & 5),Pipeline halts automatically until all 7 Brand Frame cells are filled

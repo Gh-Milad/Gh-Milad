@@ -1,0 +1,172 @@
+﻿TEAM ASSISTANTS Platform Identity and Technical Assistant Blueprint
+Part 1 Plain-Language Summary
+TEAM ASSISTANTS is a brand-agnostic supervisory, orchestration, and simulation platform built to operate and monitor multiple independent businesses from one reusable technical system. Rather than acting as a single company or brand, the parent platform (Team Assistance) holds the shared software pipelines, quality gates, reporting standards, and live 2D virtual office (WORLD OF YOU), while each business—starting with your fashion brand HUNA inside the separate HUNA AI Assistants folder—keeps its own brand voice, customer data, and creative outputs isolated. Within this architecture, your Technical Assistant serves as the platform's deterministic systems architect and infrastructure engineer: an engineering specialist who builds reliable data pipes, zero-cost web dashboards, and strict safety locks while leaving market research, copywriting, and video scripting to the other specialists and final approval to you as CEO.
+Synthesizing your workspace files, uploaded code, workflow screenshots, programming courses, and AI engineering research points to one central design principle: predictable code should handle all mechanical work, while AI models should be called sparingly inside strict boundaries. Engineering guides from Anthropic and IBM distinguish between open-ended autonomous loops—which can drift off-task and exhaust limited quotas—and structured workflows where Python handles file movement, formatting, and office-map updates at zero AI token cost, invoking Gemini once per stage with tight output templates. Your workflow screenshots also documented real-world bottlenecks—Free-tier API caps (5 requests per minute and 20 per day), iPad browser upload freezes, mobile paste indentation bugs, slow VPN timeouts between chat and Google Drive, and credit-card walls on security tools—giving the Technical Assistant a clear mandate to route heavy tasks through server-side Colab scripts and card-free web controls.
+Several technical gaps remain before live multi-brand campaigns can run end to end without manual fixes. The modular Colab notebook and the WORLD OF YOU state exporter expect slightly different handoff field names, the notebook's final script stage still auto-approves instead of pausing for your sign-off (GOV-01), the live /ceo website approvals save to Cloudflare storage without yet syncing back to your Google Drive folders, and the main Colab pipeline paths are still hardcoded to the parent folder rather than isolated client folders like HUNA. Part 2 details the full workspace audit, screenshot telemetry, scientific grounding, upgraded Technical Assistant capabilities, and specific questions for you and the other agents to resolve these remaining gaps.
+Part 2 Detailed and Comprehensive Breakdown
+1. Multi-Tenant Identity and Organizational Governance
+Under the December 1, 2026 separation rule (REP-03) codified in Section 10 of Office Manager Charter & CEO Reporting Protocol, TEAM ASSISTANTS is defined as a multi-tenant, brand-agnostic Parent Command and Simulation Platform. The parent workspace maintains a blank 0 / 7 Brand Frame template in CEO Executive Report -[span_1](start_span)[span_1](end_span)[span_4](start_span)[span_4](end_span) Team Assistance Operations so it never assumes a subsidiary's brand identity. Project #1, HUNA, operates in isolation inside Shared / HUNA / HUNA AI Assistants (3 independent subfolders, 7 copied governance/specialist files, 2 HUNA brand docs, and its own 7 / 7 active parameters for the Silent Dialogue collection), pending the rename of its control sheet to HUNA - Operations & Brand Control and source attachment in the HUNA Team Assistants NotebookLM workspace.
+Role / Component
+	Operational Identity & Office Zone
+	Core Mandate & Deliverable Contract
+	Scope Boundaries & Governance Gates
+	CEO / Founder (User)
+	Executive Leader (CEO Control Gate)
+	Sets platform strategy, populates Brand Frame parameters, and holds final sign-off authority.
+	Ultimate gatekeeper under GOV-01 (auto_approve=False, require_approval=True) across parent and subsidiary tiers.
+	Office Manager (Gemini)
+	Supervisory Coordinator (Ops Command Desk)
+	Audits team activity on a 4x/day cadence (08:00 AM, 12:00 PM, 04:00 PM, 08:00 PM), maintains Brand Frame governance, owns rules (REP-02), and defines WORLD OF YOU XP thresholds.
+	Cannot write code or bypass GOV-01; escalates to CEO on missing business direction, external OAuth/API limits, or final sign-offs.
+	Technical Assistant (Gemini)
+	Systems Architect & Infrastructure Engineer (Ingestion Terminal / Server Room)
+	Builds Python SDK (google-genai) Colab pipelines, YouTube/CSV/JSON connectors, dual .json/.md Handoff Bus, zero-token export_world_state.py, and Astro + Cloudflare Pages site.
+	Scope-locked to software, schemas, and infrastructure; never performs market research, brand copywriting, or video scripting.
+	Market Analyzer (Specialist #1)
+	Upstream Intelligence (Research Lab / Standby Market)
+	Processes 01_data_to_market using COMPANY_NICHE and TARGET_AUDIENCE into a 5-section MarketIntelligenceBrief (02_market_to_content).
+	Grounded strictly in approved inputs (PIL-01); prohibited from fabricating statistics, coding, managing Drive, or writing copy.
+	Content Creator (Specialist #2)
+	Core Copy & Narrative Engine (Copy Desk / Standby Content)
+	Converts 02_market_to_content using BRAND_VOICE and TARGET_FORMAT into a ContentPackage (03_content_to_scenario) with 3 hooks, word-counted copy, narrative beats, and CTAs.
+	Enforces zero AI clichés, word-count caps, and @absolute-mode; never redoes research or writes camera directions.
+	Scenario Writer (Specialist #3)
+	Visual Storytelling & Storyboards (Storyboard Studio / Standby Scenario)
+	Translates 03_content_to_scenario using BRAND_COLORS, VIDEO_FORMAT, and VIDEO_DURATION_SEC into a 5-column ScenarioScript (04_final_scenario) at 130–150 WPM.
+	Never rewrites core copy or writes code; enforces a 0–3s hook and 3–5s retention pattern interrupts.
+	Watcher Mode (Phase 4 UI)
+	Read-Only Spectator View (/world)
+	Frontend observer displaying live agent positions, active queues, alerts, and XP via sanitized world_state.json.
+	Strictly read-only interface rather than an LLM agent; exposes zero write or approval endpoints.
+	Every operational message and artifact across these roles is governed by four cross-team directives: @absolute-mode (immediate analytical start, zero greetings or filler, hard termination), GOV-01 (prohibiting any unapproved creation, edit, rename, move, or deletion across Drive, Sheets, Colab, or external repositories), REP-01 (mandatory plain-language executive summary before granular technical breakdown), and REP-02 (plain-language translation of creative or technical mechanisms for investor transparency, paired with direct Office Manager rule ownership in Drive documents and spreadsheets).
+2. Inventory of Existing Technical Codebase and Infrastructure
+The technical codebase evolved across four iterations from an exploratory single-notebook scratchpad (untitled11.py) into a modular 25-cell Google Colab pipeline (Team_Assistance_Modular_Pipeline.ipynb) and a live $0/month static web and edge-API platform (te[span_2](start_span)[span_2](end_span)[span_5](start_span)[span_5](end_span)am-assistance-website-phase1-4.zip). Notably, direct Drive document queries for Team_Assistance_Pipeline.ipynb, Team_Assistance_Modular_Pipeline.ipynb, Technical Assistant - Complete Code & Operations Manual, and Website Phase 1-4 Code & Deployment Guide returned empty or unavailable payloads in individual doc lookups, whereas the uploaded notebook files, zip archive, and deployment summaries provide the full source and audit trail (Technical Assistant - Complete Code & Operations Manual is recorded as trashed: true in Google Drive).
+Artifact / Component
+	Structure & Footprint
+	Implemented Technical Capabilities
+	Current Verified State
+	untitled11.py
+	Multi-stage Colab scratchpad
+	Prototyped Interactions API (previous_interaction_id, TicketTriage), pace_request(13.0) + call_with_retry, YouTube/CSV connectors, Drive persistence, then eliminated call_with_retry in favor of single-call ask_gemini and Raw_Exports/ drop-folder ingestion.
+	Superseded prototype capturing early API resilience lessons.
+	team_assistance_pipeline_single_cell.py & 5_cells.py
+	22,130 B / 33,647 B (_Archive/)
+	Self-contained 1-cell and 5-cell pipelines introducing build_compact_prompt_context() token trimming and HandoffPacket (handoff_id, timestamp_utc, 04_scenario_production).
+	Archived in Team Assistance/_Archive/ under GATE-03 cleanup.
+	team_assistance_pipeline.py & Team_Assistance_Pipeline.ipynb
+	3-cell refactored .py & .ipynb
+	Merged setup, connectors, Google Sheets Brand Frame (A2:B8) and Operations Log (A13:G) sync, plus Mode A/B stage runners.
+	Superseded; 3-cell .ipynb trashed in Technical Assistant/.
+	Team_Assistance_Modular_Pipeline.ipynb
+	25 cells (title + 12 Markdown + 12 Python; 54,462 B)
+	Separates dependencies, Drive mount, single-call ask_gemini() (gemini-3.8-flash), 9 Pydantic schemas, YouTube Data API v3 (fetch_[span_43](start_span)[span_43](end_span)youtube_packet), FIELD_ALIASES CSV/JSON normalizer, dual .json/.md Handoff Bus, Google Sheets sync, and Stages 0–3.
+	Cells 1–3 verified (API_OK); 01_data_to_market holds test batch batch_1795647127 (needs_review); Cells 4–12 awaiting live run.
+	team-assistance-website-phase1-4.zip & Gh-Milad/team-assistance-website
+	21 zip entries (20 source/config files + 1 .pyc; 23,521 B compressed) + 5 auth commits
+	Astro (output: 'static'), TypeScript, HTML5 <canvas> 12x8 grid (WorldOf[span_44](start_span)[span_44](end_span)ficeCanvas.ts, 76px tiles, 0.12 lerp, green/amber/red gate beacons), zero-token exporter/export_world_state.py (+10, +50/+25, +100 Team XP, GATE_STALLED_24H, public/data/world_state.json vs. private/ceo_state.json), and Cloudflare Pages Functions (/api/ceo/state, /api/ceo/gate-action).
+	Deployed live at https://team-assistance-website.pages.dev ($0/month); /world public Watcher Mode and /ceo CEO_ADMIN_TOKEN + KV CEO_WORLD_STATE (2d6d4a31da1d4072b3e905c2944a5186) write verified 2026-12-01T22:25:01.271Z.
+	Sift AI MCP & Social Ops Playbook
+	Streamable HTTP (https://mcp.getsift.ai/mcp)
+	Triage/noise filtering, topic/sentiment/SLA/CSAT analytics, and human-confirmed reply tools (prepare_reply, review_reply, open_reply) over Personal OAuth (PKCE S256).
+	Documented in TEAM ASSISTANTS (0.1–0.5); external MCP client (such as Gemini CLI) not yet connected.
+	3. Operational Telemetry and Constraints from Workflow Screenshots
+Inspecting the workflow screenshots and execution traces across seven external tools reveals that real-world operational failures stemmed primarily from platform limits, mobile browser quirks, and network boundaries rather than LLM prompt quality. In Google AI Studio (Project: Template), the Free Tier rate-limit dashboard displayed Gemini 3.8 Flash reaching 4 / 5 requests per minute (amber warning) and 12 / 250K tokens per minute, while Gemini 4 Hydrogen sat unused at 0 / 5 RPM and Genie 4 and Gemini 4 Neon showed 0 / 0. Subsequent Colab testing hit the 20 RPD daily cap (GenerateRequestsPerDayPerProjectPerModel-FreeTier) alongside transient 503 UNAVAILABLE spikes, demonstrating that call_with_retry wrappers waste daily quota and stall notebooks when a daily cap is hit—motivating the shift to single-call ask_gemini() with zero retry loops and strict zero-token preprocessing.
+Cloud configuration and client-environment screenshots exposed equally concrete constraints. In Google Cloud Console, selecting Gemini or Agent Platform API restrictions triggered a mandatory service-account binding requirement, which was cleanly avoided by scoping YOUTUBE_API_KEY solely to YouTube Data API v3 as a separate Colab Secret. Inside Google Colab on iPad and mobile Brave, Split View tab switching paused WebSockets (Connecting / Resuming execution), files.upload() (Choose Files) stalled inside Split View, and pasting multi-line Python into Brave's mobile CodeMirror editor caused cumulative +4-space indentation drift (IndentationError on line 25). Similarly, Gemini mobile/web chat sessions (5f0fba8 and f1dadf2e) hung repeatedly for 7–24 minutes on Connecting to Google Drive over 1.58–10.1 KB/s VPN throughput with 51 open tabs, while standard drive.mount failed to traverse "Shared with me" folders (FileNotFoundError on HUNA AI Assistants). Shifting ingestion to Drive drop-folders (Raw_Exports/), delivering mobile deployment hotfixes in flat-indent single-line blocks, and running multi-file Drive operations server-side via Colab Drive v3 API (supportsAllDrives=True) eliminated those bottlenecks.
+Security and deployment screenshots across GitHub, Cloudflare, and the Gemini UI completed the operational picture. A GitHub classic token (Team-Assistants) was initially generated with 12 over-privileged scope groups and pasted into chat (SOP-04 violation), requiring immediate revocation and least-privilege scoping (repo and workflow only) inside Colab Secrets. On Cloudflare, initial deployment hit three hurdles: landing on the Workers flow (npx wrangler deploy) instead of Cloudflare Pages (Astro / npm run build / dist), encountering Error 8000022 from a placeholder KV ID, and encountering a credit-card onboarding wall on Cloudflare Zero Trust. Replacing Zero Trust with a $0/month card-free CEO_ADMIN_TOKEN (SHA-256 constant-time verification in functions/api/ceo/_auth.ts) resolved the billing blocker, and redeploying (22:19:30Z) after fixing a two-line terminal wrap in the 43-character token resolved HTTP 401 and verified live KV persistence. Finally, Gemini UI screenshots showed that presenting two Google Sheets confirmation cards in one message disables the second card once the first is confirmed, establishing a one-card-per-turn operational rule.
+Interface / Environment
+	Observed Operational Failure / Telemetry
+	Technical Mitigation Embedded in Capabilities
+	Google AI Studio & Colab Runtime
+	4 / 5 RPM amber peak, 20 RPD daily cap, 503 UNAVAILABLE spikes, and call_with_retry quota burn.
+	Single-call ask[span_50](start_span)[span_50](end_span)_gemini() (0 retry loops), zero-token deterministic Python preprocessing, and build_compact_prompt_context().
+	Google Cloud Console
+	Mandatory service-account binding when restricting keys to Gemini / Agent Platform APIs.
+	Isolate YOUTUBE_API_KEY restricted strictly to YouTube Data API v3 in Colab Secrets separate from Temp.
+	Colab on iPad & Mobile Brave
+	Split View WebSocket drops (Resuming execution), stalled Choose Files picker, and cumulative +4-space paste drift (IndentationError).
+	Use Drive Raw_Exports/ drop-folder ingestion (ingest_latest_from_drive()) and flat-indent Python blocks for mobile pastes.
+	Google Drive & Gemini Chat RPC
+	MyDrive mount blind to "Shared with me" (FileNotFoundError), 7–24 min chat RPC hangs (1.58–10.1 KB/s, 51 tabs), and 17 shortcuts instead of copies.
+	Execute multi-file Drive setup/copying server-side in Colab using Drive v3 REST API (supportsAllDrives=True, MediaIoBaseDownload).
+	GitHub & Cloudflare Pages
+	12-scope PAT exposure in chat, Workers vs. Pages confusion, Error 8000022 KV ID error, Zero Trust card wall, and wrapped-token HTTP 401.
+	Least-privilege PATs (repo + workflow[span_51](start_span)[span_51](end_span)) in Secrets, Pages (dist) preset, real KV hex ID, and card-free SHA-256 CEO_ADMIN_TOKEN (_auth.ts).
+	Gemini Multi-Card Confirmation UI
+	Confirming Card 1 in a two-card response grays out and disables Card 2 (CEO Desk - Executive Reports).
+	Enforce one Drive/Sheets confirmation target per turn or sequential Approved follow-up.
+	4. Synthesis of Provided YouTube Sources and CS Paradigms
+Reviewing the five sample YouTube sources establishes a clear conceptual bridge from computer science fundamentals to production AI agent engineering. Two caveats apply to source availability: exact playlist titles and video lists for playlist PLTZYG7bZ1u6pQJShZs9iV0aJNzsqTm4Mx were unavailable in retrieved snippets (appearing only as a free IT/programming study playlist cited on Reddit r/CompTIA and Pantip), and direct full transcripts for hTAWHgQI4xg and EsTrWCV0Ph4 were unavailable from the YouTube pages themselves, so their synthesis relies on official descriptions, chapter indexes, curriculum pages, and published technical breakdowns.
+At the foundational layer, uerEG_yigco (Every Programming Language Explained in 16 Minutes, 1.2M views on YouTube) and its accompanying CS curriculum notes define an algorithm as an exact, ordered sequence of instructions with explicit checks and a defined termination condition—illustrating with a kettle-boiling example that computers do not guess and will wait indefinitely if a check never terminates. Paired with language specialization concepts across related programming overviews (Python for AI, automation, and data science; TypeScript/JavaScript for interactive web frontends) and MIT OpenCourseWare 6.100L Lecture 1 (xAcTmDO6NTI, 2.5M views, 51K likes), this principle directly explains why TEAM ASSISTANTS pairs Python for backend Colab/exporter automation with TypeScript/Astro for the web UI and enforces strict=True pre-flight termination checks rather than silent fallbacks.
+At the AI systems layer, IBM Technology's hTAWHgQI4xg (5 Concepts to Know for Coding with AI Agents by Cedric Clyburn, 197K views, 2.5K likes) and practitioner stress-tests by Kunal Ganglani draw a sharp boundary between an AI coding assistant (where the human owns control flow) and an AI coding agent (where the model owns a multi-step tool loop, risking silent drift). IBM's five concepts—spec-driven development (rebutting unreviewed "vibe coding"), context engineering (scoping context to prevent context rot), standardized tool calling via MCP, loop engineering with bounded memory/state, and AI security/evaluation guardrails—map directly onto our GOV-01 approval gates, minimal-context specialist contracts, and deterministic verification assertions. Nick Saraev's 2-hour course EsTrWCV0Ph4 (AI Agents FULL COURSE 2027, 1.1M views, 21K likes) reinforces multi-agent MCP workflows alongside two critical production levers already embedded in our pipeline: context management and token usage optimization.
+5. Grounding in Authoritative Computer Science and AI Systems Literature
+Authoritative engineering literature and protocol specifications reinforce why TEAM ASSISTANTS should operate as a deterministic workflow rather than an unconstrained autonomous swarm. In Building Effective Agents, Anthropic distinguishes workflows—systems where LLMs and tools are orchestrated through predefined code paths—from agents, where LLMs dynamically direct their own processes and tool usage. Anthropic notes that autonomous agents carry higher costs and compounding error risks, recommending that teams start simple, use Prompt Chaining when tasks decompose cleanly into fixed subtasks (trading slight latency for higher accuracy, exactly like Stage 0→1→2→3), apply Parallelization/Sectioning to isolate guardrails from core generation, craft transparent Agent-Computer Interfaces (ACI), and maintain human review for system alignment.
+Protocol and systems literature further sharpens the platform's integration and evaluation boundaries. The official Model Context Protocol (MCP) specification defines a clean separation between MCP Hosts, 1:1 MCP Clients, and MCP Servers serving Resources, Prompts, and Tools over JSON-RPC 2.0, alongside client Elicitation (requesting user confirmation) and Tasks for durable handles. Remote MCP connections such as Sift AI rely on Streamable HTTP and OAuth 2.0 Dynamic Client Registration (RFC 7591), Authorization Server Metadata (RFC 8414), and PKCE (S256)—with security analyses warning that MCP servers sit inside critical infrastructure and require strict audit logging and token scoping. In multi-agent academic literature, arXiv:2506.11009 highlights ongoing human-in-the-loop governance challenges in LLM software agents, while a striking cautionary case appears in arXiv:2511.15755: the paper claiming deterministic, zero-variance multi-agent decision support was withdrawn by its author after a code audit discovered that the multi-agent action list was a hardcoded source constant rather than actual model output and the scorer evaluated only that constant. That incident directly validates our rule quarantining persistence test batches (batch_1795647127 / @test_user) via TEST_BATCH_ACTIVE in export_world_state.py and requiring empirical pass/fail checks on live model outputs.
+Finally, official Gemini API documentation and developer forum reports (discuss.ai.google.dev / ai.google.dev) highlight an architectural subtlety in token budgeting: countTokens and project RPM/RPD limits account for all input parts, system instructions, and structured JSON schema tokens combined, while generationConfig.maxOutputTokens enforces a combined ceiling over both internal reasoning (thoughtsTokenCount) and visible output (candidatesTokenCount). Consequently, capping max_output_tokens too aggressively (such as 450–500 tokens) on a thinking-enabled model risks truncating structured Pydantic JSON mid-response. On the edge web tier, Cloudflare Workers KV provides eventually consistent distributed storage ($0 free tier) appropriate for CEO_WORLD_STATE gate snapshots when paired with Web Crypto SHA-256 constant-time comparison (_auth.ts) to prevent timing leaks without Zero Trust credit-card onboarding.
+6. Synthesized Identity, Capability Matrix, and Operating Doctrine
+Combining internal workspace charters, screenshot-derived telemetry, and computer science principles establishes a unified operating doctrine for both layers:
+* TEAM ASSISTANTS Platform Identity: A brand-agnostic, multi-tenant Human-in-the-Loop Agentic Operating System and Simulation Platform. Instead of running an unguided agent swarm, it executes Anthropic-style Prompt-Chained Deterministic Workflows across isolated brand subsidiaries (REP-03), pairing zero-token data normalization and state visualization (WORLD OF YOU) with strict GOV-01 executive checkpoints.
+* Technical Assistant Identity: Deterministic Systems Architect and Infrastructure Engineer (Server Room / Ingestion Terminal). The Technical Assistant owns typed Pydantic contracts, quota-safe single-call LLM wrappers, server-side Drive/Sheets APIs, external MCP/API connectors, $0/month Cloudflare Pages/KV edge engineering, and mobile-resilient deployment automation—operating strictly under GOV-01, REP-01, REP-02, REP-03, and @absolute-mode.
+Capability ID
+	Technical Assistant Capability
+	Operational Mechanism & Engineering Safeguard
+	TA-CAP-01
+	Deterministic Workflow & Contract Engineering
+	Designs typed Pydantic v2 schemas and prompt-chained stages (Stage 0–3) enforcing auto_approve=False and require_approval=True.
+	TA-CAP-02
+	Quota-Safe & Thinking-Aware LLM Wrapping
+	Uses single-call ask_gemini() (0 retries), build_compact_prompt_context(), thinking-safe output ceilings, and explicit 60s cooldowns on 429/503.
+	TA-CAP-03
+	Zero-Token Ingestion & Observability
+	Operates YouTube Data API v3, FIELD_ALIASES CSV/JSON normalization (Raw_Exports/), and export_world_state.py at 0 LLM tokens.
+	TA-CAP-04
+	Server-Side Multi-Tenant Drive & Sheets Sync
+	Uses Colab Drive v3 (supportsAllDrives=True) and Sheets v4 APIs to bypass "Shared with me" mount gaps, mobile VPN hangs, and UI multi-card lockouts.
+	TA-CAP-05
+	Card-Free Edge Web & Cryptographic Auth
+	Maintains Astro + HTML5 <canvas> sites on Cloudflare Pages ($0/mo), KV (CEO_WORLD_STATE), and constant-time SHA-256 CEO_ADMIN_TOKEN verification (_auth.ts).
+	TA-CAP-06
+	Mobile-Resilient Delivery & Credential Hygiene
+	Outputs flat-indent code blocks immune to mobile Brave paste drift, enforces least-privilege API/PAT scopes, and isolates all secrets in Colab/Edge Secrets.
+	7. Gap Analysis, Technical Bottlenecks, and Alignment Questions
+Auditing the live workspace and code artifacts (26 recorded milestones in Instructions: 24 completed, 2 action required) identifies six concrete technical gaps requiring alignment before full multi-tenant production:
+Gap ID
+	Affected Artifacts
+	Verified Discrepancy / Bottleneck
+	Production Impact
+	GAP-01
+	Team_Assistance_Modular_Pipeline.ipynb vs. team_assistance_pipeline_5_cells.py vs. export_world_state.py
+	Schema and filename drift: the modular notebook () defines HandoffPacket without handoff_id and uses timestamp, top_3_pain_points, spoken_narrative_beats, and 04_final_scenario. The 5-cell script () uses handoff_id, timestamp_utc, top_pain_points, core_narrative_beats, and 04_scenario_production, while export_world_state.py () expects handoff_id, timestamp_utc, and 04_final_scenario.json.
+	Running the modular notebook directly will cause export_worl[span_56](start_span)[span_56](end_span)d_state.py to miss handoff_id and timestamp_utc when calculating stall hours and idempotent XP.
+	GAP-02
+	Team_Assistance_Modular_Pipeline.ipynb (Cells 3, 10, 11, 12)
+	GOV-01 and token-budget drift: Cell 11 hardcodes status="approved" on 04_final_scenario, Cell 12 run_full_pipeline passes auto_approve=True, Cell 10 lacks the chat-supplied TARGET_FORMAT word-count audit diff, and Cell 3 omits thinking-safe max_output_tokens.
+	Stage 3 bypasses CEO sign-off (GOV-01), Mode B auto-approves stages, and uncalibrated output caps risk truncated JSON.
+	GAP-03
+	functions/api/ceo/gate-action.ts vs. Agent_Handoffs/*.json & export_world_state.py
+	Edge KV vs. Drive/GitHub split: the card-free gate-action.ts writes approvals into Cloudflare KV (ceo_state) rather than firing GitHub repository_dispatch (ceo_gate_decision), and Colab has no sync reading KV decisions back into Drive Agent_Handoffs/*.json.
+	Approving a gate on /ceo persists to KV (22:25:01Z) but does not automatically unlock Stage 1 in Colab or refresh /world (world_state.json).
+	GAP-04
+	Team_Assistance_Modular_Pipeline.ipynb (Cells 2 & 7)
+	Hardcoded parent workspace (REP-03): BASE_DIR is locked to /content/drive/MyDrive/Team Assistance and CEO_REPORT_TITLE to CEO Executive Report - Team Assistance Operations.
+	Cannot execute isolated HUNA campaigns inside Shared / HUNA / HUNA AI Assistants/ (supportsAllDrives=True) without adding a tenant configuration parameter.
+	GAP-05
+	Drive Workspace & HUNA NotebookLM
+	Pending hygiene and real data: Technical Assistant - Complete Code & Operations Manual remains in Drive Trash (trashed: true), HUNA's control sheet awaits renaming to HUNA - Operations & Brand Control and attachment in HUNA Team Assistants (23ffc127-b7d6-4305-8cf0-421ed73b33c9), and 01_data_to_market holds test batch batc[span_104](start_span)[span_104](end_span)h_1795647127 (GATE_STALLED_24H).
+	Stages 1–3 remain blocked on synthetic test data, and HUNA's dedicated NotebookLM lacks source grounding.
+	GAP-06
+	Sift AI MCP (https://mcp.getsift.ai/mcp) & 4x/Day Scheduler
+	External integrations incomplete: Sift MCP requires an external client (such as Gemini CLI) with Personal OAuth (PKCE S256), and the automated 4x/day scheduler (TODO-10) is not yet deployed.
+	Social listening relies on manual Raw_Exports/ CSV/JSON drops, and 4x/day audits occur only during manual check-ins.
+	Targeted Alignment Questions for CEO and Peer Agents
+Questions for the CEO (User):
+1. Do you approve applying a single consolidated update (GOV-01) to Team_Assistance_Modular_Pipeline.ipynb to resolve GAP-01–GAP-04 (unifying handoff_id and timestamp_utc, restoring status="needs_review" in Cell 11, embedding Cell 10's TARGET_FORMAT word-count audit, adding a thinking-safe max_output_tokens ceiling, and adding a TENANT_CONFIG switch for both Parent and Shared / HUNA / HUNA AI Assistants)?
+2. For /ceo web approvals (GAP-03), should button clicks on team-assistance-website.pages.dev/ceo remain strictly inside Cloudflare KV (with Colab reading GE[span_26](start_span)[span_26](end_span)[span_29](start_span)[span_29](end_span)T /api/ceo/state before Stages 1–3), or should gate-action.ts also trigger a GitHub repository_dispatch (GITHUB_PAT stored in Cloudflare Secrets) so /world refreshes automatically?
+3. Should Technical Assistant - Complete Code & Operations Manual be restored from Google Drive Trash or permanently retired in favor of Instructions and Team_Assistance_Modular_Pipeline.ipynb?
+4. Do you want to configure Gemini CLI on a local PC for live Sift AI MCP (PKCE S256) social listening, or continue exclusively with zero-setup Raw_Exports/ CSV/JSON drops plus YouTube Data API v3 (Option A + B)?
+Questions for Peer Agents (for Cross-Agent Alignment):
+1. To Office Manager: Should exporter/export_world_state.py publish separate world_state.json snapshots per subsidiary or a multi-tenant switcher inside /world displaying both TEAM ASSISTANTS platform metrics and HUNA campaigns, and what XP penalty or alert rule applies if Stage 2's word_count_audit exceeds TARGET_FORMAT limits?
+2. To Market Analyzer: Given gemini-3.8-flash's 250K TPM and 20 RPD Free-tier caps alongside build_compact_prompt_context(), what minimum comment sample size (15, 30, or 50 top-liked items per source) and exact metadata fields do you require in 01_data_to_market to extract grounded pain points without losing analytical signal?
+3. To Content Creator: In ContentPackage, should Cell 10's deterministic Python audit enforce separate regex-based word-count checks for each subsection inside primary_written_asset (for example, spoken Reel script vs. caption body) rather than a single combined word count?
+4. To Scenario Writer: For ScenarioScript (30s 9:16 Reels), should run_stage_3_scenario_writer run an automated Python pacing check (total_spoken_words / (VIDEO_DURATION_SEC / 60)) that flags scripts outside 130–150 WPM in 04_final_scenario.md prior to CEO gate review?
+Works cited
+1. , https://drive.google.com/open?id=1IgUWYgEJxyVjLRjAwIiJ1moeBVz_82xYbcwJj-DBz6s 2. TEAM ASSISTANTS, uploaded:TEAM ASSISTANTS 3. team_assistance_pipeline.py, uploaded:team_assistance_pipeline.py 4. Team_Assistance_Modular_Pipeline.ipynb, uploaded:Team_Assistance_Modular_Pipeline.ipynb 5. Building effective AI agents - Anthropic, https://www.anthropic.com/research/building-effective-agents 6. 5 Concepts for Coding With AI Agents (IBM's Framework), https://www.kunalganglani.com/blog/concepts-coding-ai-agents 7. Gemini 3.8 Flash Free Tier: repeated 429, https://discuss.ai.google.dev/t/gemini-3-8-flash-free-tier-repeated-429-resource-exhausted-without-quota-details/195185 8. team-assistance-website-phase1-4.zip, uploaded:team-assistance-website-phase1-4.zip 9. I got accepted into a IT bootcamp. It starts in 30 days any studying, https://www.reddit.com/r/CompTIA/comments/1xqllby/i_got_accepted_into_a_it_bootcamp_it_starts_in_30/ 10. จะสอบถามเรื่องสมัครงานเป็น IT Support ต้องเตรียมตัวอย่างไรครับ - Pantip, https://pantip.com/topic/42058111 11. 5 Concepts to Know for Coding with AI Agents - YouTube, https://www.youtube.com/watch?v=hTAWHgQI4xg 12. AI Agents FULL COURSE 2027 (2 Hours, 100% FREE) - YouTube, https://www.youtube.com/watch?v=EsTrWCV0Ph4 13. [B! ツール] Every Programming Language Explained in 16 Minutes, https://b.hatena.ne.jp/entry/s/www.youtube.com/watch?v=uerEG_yigco 14. Every Programming Language Explained in 15 Minutes - Quin Tube, https://quintube.com/watch?v=107948 15. מה זה תכנות · תום כהן מלמד, https://teach.tom-cohen.com/p/c-u1-programming?print=1&autoprint=1 16. Every Programming Language Explained in 15 Minutes - YouTube, https://m.youtube.com/watch?v=4F3Vo6NGtdE 17. Every Programming Language Explained in 12 Minutes - Quin Tube, https://quintube.com/watch?yt=5beOlS5Ts24 18. Lecture 1: Introduction to CS and Programming Using Python, https://www.youtube.com/watch?v=xAcTmDO6NTI 19. Vibe Coding vs Agentic Coding: 2026 Decision Guide, https://www.kunalganglani.com/blog/vibe-coding-vs-agentic-coding 20. Architecture overview - What is the Model Context Protocol (MCP)?, https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture 21. An Introduction to MCP and Authorization | Auth0, https://auth0.com/blog/an-introduction-to-mcp-and-authorization/ 22. Authorization - What is the Model Context Protocol (MCP)?, https://modelcontextprotocol.io/specification/draft/basic/authorization 23. [2506.11009] Human-In-The-Loop Software Development Agents, https://arxiv.org/abs/2506.11009 24. Chakkrit Tantithamthavorn - dblp, https://dblp.org/pid/140/7129 25. [2511.15755] Multi-Agent LLM Orchestration Achieves Deterministic, https://arxiv.org/abs/2511.15755 26. Gemini 3.5 Flash-Lite countTokens: pricing, quota, schema, https://discuss.ai.google.dev/t/gemini-3-5-flash-lite-counttokens-pricing-quota-schema-coverage-and-thinking-cap/189068/2 27. Gemini 3.8 Flash HIGH: does maxOutputTokens include thinking, https://discuss.ai.google.dev/t/gemini-3-8-flash-high-does-maxoutputtokens-include-thinking-tokens/181077 28. When to use Eventually-Consistent caching: Cloudflare KV - YouTube, https://www.youtube.com/watch?v=LUxkljTazgE
